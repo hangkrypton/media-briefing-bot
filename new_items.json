@@ -1,268 +1,69 @@
 {
   "ai": [
     {
-      "id": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "summary_raw": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "title": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "summary_raw": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/intentful-dots",
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary_raw": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/ifood",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary_raw": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "published": "Tue, 24 Nov 2026 13:07:53 +0000",
-      "summary_raw": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "content_text": "",
-      "source": "Google DeepMind Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "published": "Thu, 26 Nov 2026 11:37:17 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "published": "Thu, 26 Nov 2026 05:05:36 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/training-swarms",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "link": "https://huggingface.co/blog/training-swarms",
-      "published": "Thu, 26 Nov 2026 00:00:00 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "title": "Where scientists draw the line on AI agents",
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "published": "Wed, 25 Nov 2026 18:52:55 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "title": "An Indic Voice Agent with CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "published": "Wed, 25 Nov 2026 10:22:09 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "published": "Wed, 25 Nov 2026 00:00:00 GMT",
+      "id": "https://huggingface.co/blog/video-trainium3",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "link": "https://huggingface.co/blog/video-trainium3",
+      "published": "Fri, 27 Nov 2026 00:00:00 GMT",
       "summary_raw": "",
       "content_text": "",
       "source": "Hugging Face Blog"
     }
   ],
-  "tools": [
-    {
-      "id": "https://www.natesilver.net/p/trump-is-radioactively-unpopular",
-      "title": "☢️ Trump is radioactively unpopular",
-      "link": "https://www.natesilver.net/p/trump-is-radioactively-unpopular",
-      "published": "Wed, 25 Nov 2026 23:38:10 GMT",
-      "summary_raw": "Embracing Jensen Huang might hurt Huang more than it helps the president. Plus, listener questions on Still Counting EP14.",
-      "content_text": "Donald Trump after returning to the White House from Walter Reed National Military Medical Center on Oct. 5, 2020. Win McNamee/Getty Images. Happy Thanksgiving Eve! I think we have a good little newsletter for you today, but let me link to this week’s Still Counting episode first: Video above, audio below. In case you’re stuck on the tarmac somewhere , we tried to have some fun, talking about the Trump-backed restoration of Jensen Huang at Nvidia , the Democrats’ debate schedule , and answering several listener questions. And yes, our Thanksgiving wish is that you’ll comment, like , review and/or subscribe to the show. The context President Trump’s approval rating has steadily declined over the past two years. Believe me: we get some things wrong around these parts. We have before and we will again. But the idea that second terms hit different and have much lower approval floors was one of those points on which we were a little ahead of the curve. Subscribe now On the podcast, we talked about how poorly Trump has performed as some kind of “populist”. I’m sorry if any of this comes across as partisan, but I’m trying to describe reality. In various ways, he’s betrayed his base. The “Liberation Day” tariffs triggered an initial decline in Trump’s numbers, but at least they were broadly consistent with what he’d promised on the campaign trail. Going to war with Iran and spiking gas prices as a result wasn’t what he advertised, however. I don’t want to overindex on this , but talking a big game about releasing the Epstein files and then basically reneging wasn’t consistent with his promises either. And then there’s this Nvidia story — and the broader embrace of Silicon Valley by the president and vice versa . Look, I respect Jensen Huang, and I don’t care who he slept with. Silicon Valley types almost seem to be promoting angles about his reported infidelity or his reported abusive treatment of staffers because it obscures the real issue here: that Nvidia’s best chips were reportedly winding up in the hands of China . AI is the most important technology of my lifetime , and one of the most important in the history of the human species. It also plausibly follows winner-take-all dynamics, and it obviously has national security implications . I don’t think Huang’s position is incoherent. Maybe American leadership in the sector is so strong that we can afford to export Blackwell chips to China because we’re not going to forsake the lead. And maybe AI is a “normal technology ,” as I think Huang and Nvidia honestly believe — although I don’t think they have much remaining credibility on the matter. But Trump ran as a “China hawk. ” Because I basically do think that AI is an extraordinary technology , and I’d put nuclear weapons in the same category, I’m going to make the obvious comparison here. […]",
-      "source": "Nate Silver"
-    },
-    {
-      "id": "https://www.natesilver.net/p/ai-is-moving-way-too-fast",
-      "title": "AI is moving way too fast",
-      "link": "https://www.natesilver.net/p/ai-is-moving-way-too-fast",
-      "published": "Tue, 24 Nov 2026 18:24:31 GMT",
-      "summary_raw": "I think AI coding tools are miraculous. So why do I feel so unsettled?",
-      "content_text": "(Getty Images/Silver Bulletin illustration) I’m not even sure where to start. So I’ll begin by quoting Scott Aaronson , the computer scientist, from his post after OpenAI announced a solution to the Navier-Stokes problem in September: My position on AI is merely the conservative, skeptical position of 2006, updated with intellectual honesty for the reality of late 2026. And that position, if you need me to spell it out, is as follows: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA The thing is, I would have sworn the Navier-Stokes proof and Aaronson’s post happened longer ago than they did: Wasn’t that in June or July, maybe back when the World Cup was going on? Nope, it was barely two months ago. I more precisely remember the date 1 of another AI inflection point: in February, when the White House designated Anthropic a supply-chain risk . That was a different kind of story, about the intersections between AI, politics and national security, rather than the progress of the technology per se . But that also feels much longer ago. A lot has happened since then. The United States went to war with Iran. Democrats won in the biggest midterm landslide in 50 years . (Also, in truly important news, the Knicks won the NBA championship. ) The implications of the midterms are vast, and the newly elected members won’t be seated until January — but hell, even Nov. 3 is starting to feel like a long time ago. Because over the past three weeks, the news has been fucking crazy. Share On Nov. 12, Nvidia CEO Jensen Huang resigned after he acknowledged an affair with a woman reported to be a Chinese spy. Last week, Anthropic had the largest IPO in history . Then the next day, Anthropic mathematician Levent Alpoge announced that, using a superpowered version of Claude, he’d identified a solution to an even more challenging mathematical problem: the Riemann hypothesis. 2 Then, on Monday morning, under pressure from President Trump, Nvidia announced it had restored Huang as CEO, sending its stock up more than 30 percent and putting the broader NASDAQ so far ahead that trading on NASDAQ-100 futures briefly had to be halted because they triggered a “circuit breaker”. I’ve been in the news business for a long time. There’s not supposed to be this much news this quickly. And nobody seems to know what to make of it: Anthropic’s share price has already fallen by around 25 percent since its debut in public markets last week. I can vouch for how fast AI is progressing, at least when it comes to coding As much as I don’t want to commingle what’s important to the broader world with what’s important to our business at Silver Bulletin, it’s hard not to, because there’s a common thread: AI. […]",
-      "source": "Nate Silver"
-    }
-  ],
+  "tools": [],
   "market": [
     {
-      "id": "https://www.ire.org/?p=211279",
-      "title": "IRE Voices: Betty Medsger on publishing stolen FBI files",
-      "link": "https://www.ire.org/2026/11/24/ire-voices-betty-medsger-on-publishing-stolen-fbi-files/",
-      "published": "Tue, 24 Nov 2026 19:05:18 +0000",
-      "summary_raw": "IRE Voices: Betty Medsger on publishing stolen FBI files \"I never felt afraid…I was very concerned about the people who burglarized the FBI office and sent me the files they had stolen [because their fingerprints might have been on the pages and envelope]…so I destroyed the original copies to make sure that I was in…",
-      "content_text": "IRE Voices: Betty Medsger on publishing stolen FBI files \"I never felt afraid…I was very concerned about the people who burglarized the FBI office and sent me the files they had stolen [because their fingerprints might have been on the pages and envelope]…so I destroyed the original copies to make sure that I was in a position to protect my sources if I ever—if what I had ever ended up in the wrong hands,\" says Betty Medsger in an interview with IRE. In March 1971, Medsger, then a Washington Post reporter, received what would come to be known as the Media files. Stolen from the FBI office in Media, PA, the packet of files included a cover letter explaining that the files came from the Citizens Commission to Investigate the FBI. The Commission, risking decades in prison, burglarized the Media office to discover evidence of the FBI's suppression of dissent, which they considered a crime against democracy. At the time, there was no official oversight for the FBI or similar agencies. The eight members of the self-appointed commission never were caught and remained anonymous until the 2014 publication of Medsger's book, The Burglary: The Discovery of J. Edgar Hoover’s Secret FBI. The files revealed massive illegal surveillance operations conducted particularly against Black Americans, who were targeted not due to criminal suspicion but racial discrimination. The FBI’s worst operations, COINTELPRO, were revealed in these files. These secret operations were designed to “disrupt and neutralize” people Hoover regarded as subversive. They ranged from crude to cruel and even included murder. Of the five people who received the files—two members of Congress, a reporter at The New York Times, a reporter at The Los Angeles Times, and Medsger—only Medsger published the content of the files. The other recipients returned the files to the FBI. The decision to publish was difficult for Washington Post publisher Katharine Graham; it was the first time the Nixon administration demanded she suppress a story. These revelations by Medsger and the Post led to the first congressional investigations of the FBI and all intelligence agencies, and were part of a shift from journalists protecting the secrets of such agencies to holding them accountable. When Medsger received the files, she did not consider herself an investigative reporter. “I was just a reporter dealing with what came my way,” she says. That changed by the time IRE was formed. Medsger became a founding member and \"...realized that [investigative reporting] was wonderful work.\" She says, \"IRE expanded what I saw as possible for me and others, including my future students, to do.\" Medsger became a journalist overnight in 1964. Planning to teach high school in the fall, shortly after graduating from college in January, she applied for a job as a filing clerk at the local newspaper. […]",
-      "source": "IRE (Investigative Reporters & Editors)"
-    },
-    {
-      "id": "https://wan-ifra.org/?p=124157",
-      "title": "Blocking, charging and licensing: How Kleine Zeitung and KG Media manage bot access",
-      "link": "https://wan-ifra.org/2026/11/blocking-charging-and-licensing-how-kleine-zeitung-and-kg-media-manage-bot-access/",
-      "published": "Thu, 26 Nov 2026 10:10:30 +0000",
-      "summary_raw": "Indonesia's KG Media and Austria’s Kleine Zeitung could not be more different. They vary in scale, market size, audience profile and organisational structure. But they share a common challenge: bot traffic.",
-      "content_text": "The recent Asian Media Leaders Summit brought diverse publishers together to talk strategy and how they were responding to market disruption. Xenia Daum , CEO of Austria’s Kleine Zeitung, and Andy Budiman of Indonesia’s KG Media shared how their organisations were responding to AI companies’ accelerating demand for publisher content. Kleine Zeitung is Austria’s largest regional news publisher, owned by the Styria Media Group. Its print and online editions serve communities in the Austrian states of Styria and Carinthia – which have a combined population of 1.8-million people. It reaches a third of the population via print, and almost 43% though either its print or digital products. KG Media is a sprawling Indonesian media conglomerate with interests in TV, online, print and radio. In its heyday the group’s flagship newspaper, Kompas, reached 1% of Indonesia’s population. “But today, even addressing 1% of the 286-million population on digital directly, is a heavy task,” said Budiman. “..our goal is to address the top of the population, which actually controls the majority of the economy in Indonesia.” Kleine Zeitung’s accelerating bot traffic Kleine Zeitung recorded nearly 70 million bot requests over three months, with regional articles among the most frequently crawled content. AI bot traffic is accelerating month by month according to figures from its recently introduced TollBit paywall – moving from 2.7% of total traffic to 4.4% in three months to October. Daum regards AI-companies as Frenemies: “We can’t avoid them, we have to work with them.” But the challenge for a small publisher like Kleine Zeitung was getting access to the AI companies – something TollBit offers. The paywall now blocks all bots by default, but then identifies them and interrogates what they want to do with the content, distinguishing between access covered by existing permissions, such as subscriber access or authorised arrangements, and commercial third-party use. Kleine Zeitung has also introduced a machine-readable, structured versions of its website content. It is charging for access not covered by an existing subscription or agreement, with potential CPM-based pricing influenced by factors such as the freshness and uniqueness of the content. “We try to find the right CPM for the right bot, at the right moment,” Daum says. Older archive material may have less value to AI companies than recent reporting. Not all bots are treated alike Kleine Zeitung distinguishes between crawlers that may bring referral traffic and those that extract content without generating meaningful visits to the publisher’s website. Daum said Kleine Zeitung had blocked Amazon’s bot because, in her account, it extracted content without bringing human traffic and had not agreed to pay for access. […]",
+      "id": "https://wan-ifra.org/?p=124347",
+      "title": "How Mediahuis works to build its future audiences through engagement, trust",
+      "link": "https://wan-ifra.org/2026/11/how-mediahuis-works-to-build-its-future-audiences-through-engagement-trust/",
+      "published": "Sun, 29 Nov 2026 11:32:54 +0000",
+      "summary_raw": "“Future audience development is not just some kind of nice marketing campaign. It really is a way of working that deserves a place in our newsrooms,” says Liesbeth Nizet, Chief Future Audiences & Growth, Mediahuis Group.",
+      "content_text": "With headquarters in Belgium, Mediahuis operates a variety of news brands across six European countries. Some of their titles, such as De Telegraaf and the Irish Independent, are national, while others are regional or local. Nizet ‘s job, as she explained it to participants at our Newsroom Summit in Oslo recently , is to find answers to questions such as: What will make the next generation choose Mediahuis’s journalism? What will get them to come back to our journalism? And at some point, what will get these younger audiences to pay for journalism? WAN-IFRA Members can download Liesbeth Nizet’s presentation slides and others from Newsroom Summit on our Knowledge Hub. Nizet and her team regularly talk with young people about their interests and how they consume news. Young people do consume a lot of news, she noted: they just don’t do so through traditional channels and publications. For GenZ, “it’s mostly about TikTok, Instagram, YouTube, Snapchat and a whole bunch of group chats – that’s really important, those group chats,” she said. Furthermore, “we need to make sure that our journalism can be spotted in those places,” she added. That’s crucial “because otherwise, we might become invisible to a whole generation.” If that happens, there’s no chance of getting them to become paying consumers as they grow older, she said. However, there are reasons for hope if news publishers are willing to adapt. For example, young people’s interests are in line with what many older readers care about, such as housing, climate, work, health, technology and democracy. The differences come, in part, from what younger audiences want to know about these topics, Nizet said. Essentially, she said, “they are curious to know whether they are able to build a future. So they do care. And all of those topics, we cover in our newspapers as well.” Not seeing themselves – and people like them – in coverage What young people also find missing from traditional media is seeing themselves and their concerns reflected within articles and other forms of content. Instead of asking “ Why don’t young people pay for news?” Nizet noted that it would be better for legacy media publishers to ask themselves “Why would anyone pay for news that doesn’t feel relevant to them?” This is the issue Mediahuis is trying to address, and they are taking several different approaches to it. One of these is Spilnews , which was launched about 18 months ago. As we reported from our Congress in Marseille, Spilnews has 18 employees with an average age of 26, and produces 60 to 70 pieces of content a week. Before the launch, the team surveyed nearly 1,000, 18-24 year olds on what they felt was missing. The answer wasn’t more information, more context, or more trustworthy voices. “Information was actually everywhere, but the connection wasn’t,” Spilnews Publisher Christopher Kenis said in Marseille. […]",
       "source": "WAN-IFRA"
     },
     {
-      "id": "https://www.niemanlab.org/?p=255502",
-      "title": "The Wall Street Journal joins a growing list of publishers disallowing bots by default",
-      "link": "https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/",
-      "published": "Tue, 24 Nov 2026 19:27:08 +0000",
-      "summary_raw": "One of the world’s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now disallows all bots by default, the company told Nieman Lab. The new bot permissions apply to all of its free and paid consumer news sites, including The Wall Street Journal, Barron’s,...",
-      "content_text": "One of the world’s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now disallows all bots by default, the company told Nieman Lab. The new bot permissions apply to all of its free and paid consumer news sites, including The Wall Street Journal, Barron’s, and MarketWatch. As part of the shift, the company revised each site’s robots.txt file — a webpage that tells bots which parts of a site they can and can’t access. Rather than reactively blacklisting bots through robots.txt, Dow Jones now operates with a whitelist for select crawlers and scrapers. “As bot traffic has shifted from discovery-oriented use cases toward systems that can ingest, summarize, or otherwise benefit from our content without a relationship in place, we have moved to a more deliberate signal,” said Nolly Evans , chief development officer at Dow Jones. “[This] signals to third parties that they must negotiate and partner directly with us for content access.” The Wall Street Journal’s whitelist contains more than 60 bots, including search engine crawlers and three scrapers operated by OpenAI, which has a $250 million-plus licensing deal with Dow Jones’ parent company, News Corp. “We’re seeing astronomical growth in bot traffic while human referrals and traffic to news sites are being curtailed,” said Evans. “That’s a clear signal to publishers that the old norms are no longer working, and that something needs to change.” Robots.txt files are voluntary guidance for all bots, including those deployed by AI companies. They’re not hard technical blocks or legally binding contracts. Some AI companies, like Perplexity, have used “stealth crawlers” to bypass robots.txt files while evading detection. Still, The Journal isn’t alone in using robots.txt to disallow bots by default, whether to create friction for scrapers, as leverage to negotiate for content licensing deals, or to minimize the burden on their servers. An analysis of the robots.txt files of 1,000 leading English-language publishers websites by the bot analytics company Known Agents shows that about 2% of those sites now disallow all bots by default, including Reuters, Bloomberg Law, Publishers Weekly, and the British technology news site The Register. Many of these publications are owned by News Corp, including several of the company’s Australian newspapers (The Australian, The Daily Telegraph in Sydney, the Herald Sun in Melbourne) and its marquee U.K. papers (The Times, The Sun, The Scottish Sun). “One of the most important issues for us is making sure that the IP journalists create is respected by the AI companies,” News Corp CEO Robert Thomson said in an interview with CNBC last week. “The principled companies want to have an agreement, and the unprincipled companies don’t. […]",
-      "source": "Nieman Lab"
+      "id": "https://wan-ifra.org/?p=124340",
+      "title": "UNESCO endorses Guidance on Fair Compensation for News",
+      "link": "https://wan-ifra.org/2026/11/unesco-endorses-guidance-on-fair-compensation-for-news/",
+      "published": "Fri, 27 Nov 2026 19:05:13 +0000",
+      "summary_raw": "Governments meeting at UNESCO in Paris last week endorsed principles for how digital platforms and AI companies should compensate publishers for the journalism they use. For publishers, it is a clear signal from governments: those who build their products on journalism must help sustain it.",
+      "content_text": "For two decades, publishers invested in journalism and platforms helped audiences find it. AI chatbots that answer questions directly have broken that bargain. Governments have now agreed on the principles for a new one, set out in UNESCO’s Guidance on Fair Compensation for News. They include: Fair value: Journalism should be recognised for the economic and public value it creates. • Choice and consent: Publishers should be able to decide how their work is used, including for different purposes. • Transparency and attribution: Technology companies should explain how they use journalism, credit it properly and help audiences find the original sources. • Fairness and independence: Compensation frameworks should address power imbalances and protect media diversity, smaller publishers and editorial independence. The endorsement came from the IPDC Council , the body that governs UNESCO’s International Programme for the Development of Communication. It is made up of 38 UNESCO Member States, elected by UNESCO’s General Conference and chosen to represent all world regions. The Council sets the programme’s policy and priorities and keeps them in line with UNESCO’s wider agenda. The Council was presented on Friday, in its biennial session, with the Draft Guidance, a document resulting from extensive stakeholder work over the last year. The basis of the effort was the Windhoek+30 Declaration : Information as a Public Good, endorsed by UNESCO’s General Conference (2021), which recognised that access to reliable information is a cornerstone of democratic societies and sustainable development. Developed under the leadership of the M20 Secretariat with ALT Advisory and the GIBS Media Leadership Think Tank , the Guidance brings Global South expertise to the centre of the fair compensation debate. The GIBS Think Tank is no newcomer to the issue: in 2023 it convened the Johannesburg conference that adopted the “ Big Tech and Journalism: Principles for Fair Compensation “. The process included 69 survey responses from 43 countries, three regional consultation roundtables with over 120 participants, 28 written submissions, 19 expert interviews conducted before and after drafting and more than 230 detailed recommendations from contributors. WAN-IFRA was part of this project from its very inception and actively participated in all stages of the process. In September, our CEO Stig Ørskov backed the draft in Project Syndicate , arguing that UNESCO’s guidelines deserved broad global support. On Friday, WAN-IFRA was at UNESCO to make that case before the Member States. “UNESCO’s guidance recognises what publishers have long known: the sustainability of journalism cannot be left to private bargaining alone,” Ørskov said. […]",
+      "source": "WAN-IFRA"
     },
     {
-      "id": "https://www.niemanlab.org/?p=255488",
-      "title": "Confident kids, cautious elders: What we get wrong (and right) about who really understands social media algorithms",
-      "link": "https://www.niemanlab.org/2026/11/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms/",
-      "published": "Tue, 24 Nov 2026 15:06:36 +0000",
-      "summary_raw": "Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the algorithm just gets me.” Ask their grandmother, and you’re more likely to get a shrug. The scene fits a story we’ve been telling for years: Young people are “digital natives”...",
-      "content_text": "Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the algorithm just gets me.” Ask their grandmother, and you’re more likely to get a shrug. The scene fits a story we’ve been telling for years: Young people are “digital natives” who intuitively grasp the platforms they grew up on, while older adults are outsiders, left behind and vulnerable. That story matters more than it used to. Algorithmically curated platforms are now a major source of news for Americans of all ages , which means people’s sense of how those systems work shapes how they judge the information they get there. But when you test what each group actually knows, rather than what they say they know, the story doesn’t hold up. In a piece last year for Nieman Lab, I reported that young adults who spent more time on social media tended to know less about how algorithms work, and I speculated that constant use might create an illusion of understanding. My recent study published in New Media & Society set out to test that idea directly — measuring not just what people know, but how confident they are about it — across the full adult age range. Surveying 1,205 U.S. adults ages 18 to 65 and older, I measured two things. First, I asked people to rate their own understanding of how algorithms select, rank, and personalize content. Second, I measured their actual awareness of how these systems work, which covers content filtering, automated decision-making, data use, and algorithmic bias. The self-ratings matched the conventional wisdom: Younger respondents rated their understanding significantly higher than older respondents did. But the awareness scores did not. Across every age group, actual awareness of how algorithms function was essentially flat. In other words, the generational edge that shows up when you ask people how well they understand algorithms isn’t a knowledge edge. It’s a confidence edge. To capture this, I use the concept “algorithmic knowledge confidence”: the gap between what people believe they know and what they can demonstrate. When self-assessment outpaces actual awareness, that’s overconfidence; when it lags behind, that’s underconfidence. Young adults tended toward the former: They don’t necessarily understand algorithms better, but they feel more certain that they do. Older adults tended toward the latter: They don’t know less, but they’re more cautious about claiming what they know. Then why would the most-online generation feel the surest? Psychologists have long documented that people mistake familiarity for understanding. When something feels easy to process — often simply because we’ve encountered it many times — we tend to assume we understand it. This is called processing fluency. Exposure to social media differs sharply by age. […]",
-      "source": "Nieman Lab"
+      "id": "https://wan-ifra.org/?p=124289",
+      "title": "Fewer, but better stories: Rethinking the value of journalism",
+      "link": "https://wan-ifra.org/2026/11/fewer-better-stories-rethinking-the-value-of-journalism/",
+      "published": "Fri, 27 Nov 2026 11:00:38 +0000",
+      "summary_raw": "The next phase of newsroom transformation may be less about mastering the latest technology and more about rediscovering what makes journalism valuable. That's the practical experience Amalie Kestler, Editor in Chief of Danish daily Politiken, gained from an intensive three-year newsroom overhaul.",
+      "content_text": "For journalists to collaborate effectively, they need to be positioned to do so effectively. “If you want people to talk together several times an hour, sit them within speaking distance,” advises Amalie Kestler . If they need to collaborate several times a day, a short walk may be enough, she adds. It sounds almost too simple to be a strategy for newsroom transformation. Yet it is one of the practical lessons emerging from a three-year overhaul that has encompassed everything from digital-first production and audience-centred commissioning to AI-powered investigative tools. At WAN-IFRA’S Newsroom Summit in Oslo last week, Kestler outlined how Politiken moved its newsroom beyond structural change, to rethink the way journalism is developed, produced, distributed and monetised. What they did Kestler has been at the forefront of Politiken’s transformation over the past three years, marked by three distinct stages: 2023: Structural The newsroom moved to a genuinely digital-first operation, separating digital production from print production. A dedicated print unit adapted digital content for the printed newspaper. 2024-2025: Operational The newsroom redesigned its routines, meetings, deadlines and working relationships, breaking down traditional editorial silos and embedding audience user needs into the commissioning and production process. 2025-2026: Content A cross-functional team combining editorial, marketing, technology and data expertise was established to experiment with ways of improving journalism, optimising content and increasing subscriptions. Collab, connect optimise: Key insights from a total overhaul Kestler distilled Politiken’s approach: “Make the collaboration physically easy, make the learning part of the operation model, then optimise and prioritise.” 1: Proximity boosts collaboration Collaboration is not just a matter of organisational charts, meetings or management directives. It can – and should – emphasises Kestler, be built into the physical working environment. She illustrates this with the introduction of a design producer role, positioned next to the front-page editor, to ensure that visual presentation and editorial decisions could be developed collaboratively throughout the day. 2: Experimentation requires cross-functional teams – and permission to fail The newly established content development team comprises three editors, a marketing specialist and a technology and data-analyst, who were explicitly encouraged to experiment and find ways to improve and optimise journalism. Their first experiment failed. Rather than abandon the objective, they reconsidered the underlying problem – drawing attention to the value of the article – leading to the team developing new opening paragraphs of paywalled articles shown to non-subscribers. […]",
+      "source": "WAN-IFRA"
     },
     {
-      "id": "https://www.poynter.org/?p=1212949",
-      "title": "Stop blaming the turkey for your Thanksgiving food coma",
-      "link": "https://www.poynter.org/fact-checking/2026/does-turkey-make-you-sleepy-thanksgiving-myth/",
-      "published": "Thu, 26 Nov 2026 11:00:41 +0000",
-      "summary_raw": "You took your last bite of pumpkin pie and helped clear the dishes. Nothing left to do now but indulge that post-Thanksgiving meal sleepiness with a nice tryptophan-induced nap. After […]",
-      "content_text": "",
-      "source": "Poynter Institute"
+      "id": "https://wan-ifra.org/?p=124192",
+      "title": "Transformation lesson from Le Monde CEO: ‘If I had known better …’",
+      "link": "https://wan-ifra.org/2026/11/transformation-lesson-from-le-monde-ceo-if-i-had-known-better/",
+      "published": "Fri, 27 Nov 2026 10:30:57 +0000",
+      "summary_raw": "Recounting Le Monde’s transformation from a newspaper on the brink of bankruptcy to a profitable digital media business, CEO Louis Dreyfus identified one decision he regrets not making earlier: investing in video.",
+      "content_text": "“If I had known better, I would have invested in video earlier,” Louis Dreyfus , President and CEO of Groupe Le Monde, said in a Q and A at the recent Asian Media Leaders Summit , when asked which decision he wished he had made sooner in the newspaper’s digital transformation. See also: Le Monde’s ‘old-fashioned’ investment in newsroom pays off with digital growth Recalling an opportunity to launch a joint venture with the founder of French digital media company Brut, Dreyfus said he had turned it down after concluding that becoming a minority shareholder was too risky. In hindsight, he believes Le Monde should have moved earlier and invested more heavily in video and the journalists needed to produce it. “So video will be something that is the next frontier for us, and something that I should have advocated more strongly for.” More than 40 people are now working on video at Le Monde, and the average number of videos viewed each month is growing. The investment is part of a wider strategy to attract younger audiences by producing journalism in formats suited to the platforms they use. “The next step is probably to have more journalists appearing on camera. We are asking our correspondents to produce more videos. This is important for us. We have more than 22 foreign bureaus, with foreign correspondents, and we need to give their work greater visibility.” Dreyfus says journalists are encouraged to be on Instagram – to give Le Monde “a new face.” YouTube, TikTok and Snapchat audiences are growing – and there is evidence that some go on to subscribe to Le Monde. “We can attract younger generations as long as we invest in the platforms where they spend their time and are prepared to adapt our content to their formats. Dreyfus said his ambition was for Le Monde to be read more widely, both internationally and in France. He warned against becoming an elite publication that only a small section of the public could afford. He also wants to persuade fellow publishers that the future of journalism depends on investing in newsrooms and protecting editorial independence. Without that independence, he argued, readers will have little reason to pay for the content.",
+      "source": "WAN-IFRA"
     },
     {
-      "id": "https://www.poynter.org/?p=1212917",
-      "title": "The Tampa Bay Times went birding in ‘GTA VI’",
-      "link": "https://www.poynter.org/reporting-editing/2026/the-tampa-bay-times-went-birding-in-gta-vi/",
-      "published": "Wed, 25 Nov 2026 13:15:54 +0000",
-      "summary_raw": "A lot of people have been waiting a long time for the newest installment in the “Grand Theft Auto” universe. Among them — bird watchers? I learned this last week […]",
-      "content_text": "",
-      "source": "Poynter Institute"
-    },
-    {
-      "id": "https://www.poynter.org/?p=1212912",
-      "title": "AI is making Black Friday scams harder to spot. Here’s what to look for.",
-      "link": "https://www.poynter.org/fact-checking/2026/how-to-spot-fake-black-friday-scam-deals/",
-      "published": "Wed, 25 Nov 2026 12:30:09 +0000",
-      "summary_raw": "Before you hit “check out” on an online Black Friday sale, you might want to double-check: Is this product real? About 1 in 3 U.S. adults say they’ve encountered an […]",
-      "content_text": "",
-      "source": "Poynter Institute"
-    },
-    {
-      "id": "https://www.poynter.org/?p=1212854",
-      "title": "IndyStar reinvents the community forum",
-      "link": "https://www.poynter.org/local-news/2026/indystar-reinvents-opinion-section/",
-      "published": "Wed, 25 Nov 2026 10:00:33 +0000",
-      "summary_raw": "This column is part of the Indianapolis Public Editor project, a pilot program designed to test whether the presence of a public editor who analyzes local coverage can elevate audience […]",
-      "content_text": "",
-      "source": "Poynter Institute"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259462",
-      "title": "What I’ve learned: Reach Wales’ editor-in-chief David James on post-paywall progress",
-      "link": "https://pressgazette.co.uk/paywalls/what-ive-learned-reach-wales-editor-in-chief-david-james-on-post-paywall-progress/",
-      "published": "Thu, 26 Nov 2026 13:04:51 +0000",
-      "summary_raw": "Editor of Wales Online shares progress on title's paid subscriptions.",
-      "content_text": "The response to Wales Online’s paid premium content “has been better than we could have hoped”, says David James, editor of Wales Online.",
+      "id": "https://pressgazette.co.uk/?p=259497",
+      "title": "News diary 30 November – 6 December: BBC funding hearing, Scotland Budget, Supreme Court challenge to private school fees",
+      "link": "https://pressgazette.co.uk/news/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees/",
+      "published": "Fri, 27 Nov 2026 16:18:53 +0000",
+      "summary_raw": "A look ahead at the key events leading the news agenda next week, from the team at Foresight News.",
+      "content_text": "Monday (November 30): Andy Burnham faces first grilling by Liaison Committee of senior MPs; Matt Brittin gives evidence at Public Accounts Committee hearing on BBC funding; Trial of former Philippines President Rodrigo Duterte opens at the International Criminal Court.",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=259478",
-      "title": "Publishers need to fight back following launch of Muse and Dots",
-      "link": "https://pressgazette.co.uk/comment-analysis/publishers-need-to-fight-back-following-launch-of-muse-and-dots/",
-      "published": "Thu, 26 Nov 2026 12:40:35 +0000",
-      "summary_raw": "Meta and OpenAI personal assistants take from journalism and give nothing back.",
-      "content_text": "Meta and OpenAI have this week rolled out AI personal assistants (Muse and Dots) which extract value from journalism whilst giving media owners zero visibility or control over how that happens.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259456",
-      "title": "Row over influencers at Number 10 comes as publishers embrace social video",
-      "link": "https://pressgazette.co.uk/social_media/row-over-influencers-at-number-10-comes-as-publishers-embrace-social-video/",
-      "published": "Thu, 26 Nov 2026 11:23:12 +0000",
-      "summary_raw": "What role will serious journalism play in a media world dominated by social video?",
-      "content_text": "Social media “influencers” being given access to Number 10 to pitch ‘softball’ questions to Andy Burnham have provoked questions over accountability and the future of journalism.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259362",
-      "title": "Named and remembered: 113 UK-based journalists killed doing their job since 1945",
-      "link": "https://pressgazette.co.uk/news/uk-journalists-killed-since-1945/",
-      "published": "Wed, 25 Nov 2026 11:56:39 +0000",
-      "summary_raw": "Munich air disaster was most deadly single event and Iraq most deadly country.",
-      "content_text": "Press Gazette research suggests more than 100 UK-based journalists and media workers have been killed doing their job since the end of the Second World War.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259427",
-      "title": "PPA names Faversham House CEO as new chair",
-      "link": "https://pressgazette.co.uk/the-wire/ppa-names-faversham-house-ceo-as-new-chair/",
-      "published": "Wed, 25 Nov 2026 10:56:22 +0000",
-      "summary_raw": "Amanda Barnes succeeds Hearst UK CEO Katie Vanneck-Smith.",
-      "content_text": "The Professional Publishers Association has named Amanda Barnes, chief executive of independent media group Faversham House, as its new chair.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259404",
-      "title": "Long-form reporting title Dispatch launches broadsheet newspaper",
-      "link": "https://pressgazette.co.uk/publishers/digital-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper/",
-      "published": "Wed, 25 Nov 2026 10:08:37 +0000",
-      "summary_raw": "Initial print run of 2,000 copies available to order and in selected shops.",
-      "content_text": "Long-form investigations title Dispatch is expanding into print with the launch of a broadsheet edition on newsprint.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259389",
-      "title": "Made night shifts a ‘joy’: Ex-Daily Mail night news editor Pat Mullarkey dies aged 97",
-      "link": "https://pressgazette.co.uk/the-wire/obituaries/made-night-shifts-a-joy-ex-daily-mail-night-news-editor-pat-mullarkey-dies-aged-97/",
-      "published": "Wed, 25 Nov 2026 09:41:00 +0000",
-      "summary_raw": "Funeral to be held 8 December in Sale, Manchester.",
-      "content_text": "Pat Mullarkey, former deputy night news editor of the Daily Mail in Manchester, has died aged 97.",
+      "id": "https://pressgazette.co.uk/?p=259493",
+      "title": "Government backs bill to stop SLAPPs silencing journalism",
+      "link": "https://pressgazette.co.uk/media_law/government-backs-bill-to-stop-slapps-silencing-journalism/",
+      "published": "Fri, 27 Nov 2026 13:58:30 +0000",
+      "summary_raw": "Bill would provide strike-out procedure to protect public interest reporting from \"lawfare\".",
+      "content_text": "A Bill to stop the use of “lawfare” to intimidate and silence whistleblowers and journalists has been backed by the Government.",
       "source": "Press Gazette"
     }
   ],
