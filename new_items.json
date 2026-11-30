@@ -1,69 +1,70 @@
 {
   "ai": [
     {
-      "id": "https://huggingface.co/blog/video-trainium3",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "published": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published": "Mon, 30 Nov 2026 11:16:32 GMT",
       "summary_raw": "",
       "content_text": "",
       "source": "Hugging Face Blog"
     }
   ],
-  "tools": [],
+  "tools": [
+    {
+      "id": "tag:github.com,2008:publish_release/20551727988",
+      "title": "datadesk released v2.2.0 at datadesk/air-quality-index",
+      "link": "https://github.com/datadesk/air-quality-index/releases/tag/v2.2.0",
+      "published": "2026-11-18 10:38:19 -0800",
+      "summary_raw": "palewire released v2.2.0 of datadesk/air-quality-index · November 18, 2026 10:38 datadesk / /datadesk/air-quality-index 2.2.0 AirNow's file has a few shapes that are not valid polygons. This release repairs them by default. Valid shapes are returned exactly as before. What changed Invalid shapes are repaired. In today's … Read more",
+      "content_text": "",
+      "source": "GitHub - palewire"
+    }
+  ],
   "market": [
     {
-      "id": "https://wan-ifra.org/?p=124347",
-      "title": "How Mediahuis works to build its future audiences through engagement, trust",
-      "link": "https://wan-ifra.org/2026/11/how-mediahuis-works-to-build-its-future-audiences-through-engagement-trust/",
-      "published": "Sun, 29 Nov 2026 11:32:54 +0000",
-      "summary_raw": "“Future audience development is not just some kind of nice marketing campaign. It really is a way of working that deserves a place in our newsrooms,” says Liesbeth Nizet, Chief Future Audiences & Growth, Mediahuis Group.",
-      "content_text": "With headquarters in Belgium, Mediahuis operates a variety of news brands across six European countries. Some of their titles, such as De Telegraaf and the Irish Independent, are national, while others are regional or local. Nizet ‘s job, as she explained it to participants at our Newsroom Summit in Oslo recently , is to find answers to questions such as: What will make the next generation choose Mediahuis’s journalism? What will get them to come back to our journalism? And at some point, what will get these younger audiences to pay for journalism? WAN-IFRA Members can download Liesbeth Nizet’s presentation slides and others from Newsroom Summit on our Knowledge Hub. Nizet and her team regularly talk with young people about their interests and how they consume news. Young people do consume a lot of news, she noted: they just don’t do so through traditional channels and publications. For GenZ, “it’s mostly about TikTok, Instagram, YouTube, Snapchat and a whole bunch of group chats – that’s really important, those group chats,” she said. Furthermore, “we need to make sure that our journalism can be spotted in those places,” she added. That’s crucial “because otherwise, we might become invisible to a whole generation.” If that happens, there’s no chance of getting them to become paying consumers as they grow older, she said. However, there are reasons for hope if news publishers are willing to adapt. For example, young people’s interests are in line with what many older readers care about, such as housing, climate, work, health, technology and democracy. The differences come, in part, from what younger audiences want to know about these topics, Nizet said. Essentially, she said, “they are curious to know whether they are able to build a future. So they do care. And all of those topics, we cover in our newspapers as well.” Not seeing themselves – and people like them – in coverage What young people also find missing from traditional media is seeing themselves and their concerns reflected within articles and other forms of content. Instead of asking “ Why don’t young people pay for news?” Nizet noted that it would be better for legacy media publishers to ask themselves “Why would anyone pay for news that doesn’t feel relevant to them?” This is the issue Mediahuis is trying to address, and they are taking several different approaches to it. One of these is Spilnews , which was launched about 18 months ago. As we reported from our Congress in Marseille, Spilnews has 18 employees with an average age of 26, and produces 60 to 70 pieces of content a week. Before the launch, the team surveyed nearly 1,000, 18-24 year olds on what they felt was missing. The answer wasn’t more information, more context, or more trustworthy voices. “Information was actually everywhere, but the connection wasn’t,” Spilnews Publisher Christopher Kenis said in Marseille. […]",
+      "id": "7412 at https://reutersinstitute.politics.ox.ac.uk",
+      "title": "How BBC News reach and trust have evolved over the past decade",
+      "link": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/BBC-reach-trust-2017-2026",
+      "published": "Thu, 26 Nov 2026 12:55:05 +0000",
+      "summary_raw": "How BBC News reach and trust have evolved over the past decade eduardo.suarez… Thu, 11/26/2026 - 12:55 Jim Egan Dr Craig T. Robertson The BBC is coming to the end of the penultimate year of its current 11-year Royal Charter , and a UK government White Paper setting out its proposed future mission and purposes from 2028 onwards is expected shortly. Ahead of that next step in the Charter Review process, this briefing looks at how BBC News in the UK has performed over the last decade in terms of two core metrics: audience reach and trust. Context First, it is important to set the scene, as the context of the UK news landscape is essential to an assessment of how the BBC has done over the last 10 years. […]",
+      "content_text": "",
+      "source": "Reuters Institute"
+    },
+    {
+      "id": "https://wan-ifra.org/?p=124430",
+      "title": "How practical global AI blueprint will help media leaders",
+      "link": "https://wan-ifra.org/2026/11/how-a-practical-global-ai-blueprint-will-help-media-leaders/",
+      "published": "Mon, 30 Nov 2026 11:41:56 +0000",
+      "summary_raw": "This past Friday, UNESCO announced its collaboration with WAN-IFRA to develop a Global Institutional Blueprint for AI Adoption and Ethical Governance in Media. The aim: to help media organisations of all sizes make informed decisions about AI and put them into practice. Here’s what WAN-IFRA Members can expect.",
+      "content_text": "As we have reported in the past few years, news organisations all over the world should be commended for embracing the use of AI, especially for navigating the numerous opportunities and risks – the conundrum that is AI. Not an easy endeavour considering the relentless pace of change. “AI is a rapidly moving target, and navigating all the decisions that come with it can feel daunting,” said Ezra Eeman, WAN-IFRA’s Director AI & Innovation and the project lead on the blueprint on WAN-IFRA’s side. “The blueprint’s aim is to help publishers turn AI ambitions into practical decisions: where to start, what to prioritise. How to connect opportunities with your mission, resources and responsibilities. A nd how to protect trust. ” And as UNESCO points out, news organisations’ ability to address some of those questions varies widely. Therefore, one of the primary objectives of creating a global blueprint is to ensure that any news organisation, regardless of size, type, or location can benefit from this tool. So that it can be used across decisions for editorial production, distribution, audience engagement, workflows or revenue models. “This blueprint is designed to give media organisations everywhere, from large newsrooms to small and financially vulnerable outlets, a shared global reference to guide how they adopt and govern AI responsibly,” said Xu Jing, the project lead on UNESCO’s side. The “practical” part of the blueprint is key; it is intended to be an operational tool, not an academic paper. For example, Eeman said, “ Expect clear steps, useful tools and a practical template to shape your own 90-day plan, even with limited resources .” Grounded on existing knowledge and experience, as well as planned evidence-based research and consultations of a spectrum of media organisations, the blueprint sets out to guide organisations by context and ambition, no matter where they are in their AI journeys. And a key sequence of the blueprint – Orient, Assess, Decide, Act, Review – allows publishers to enter the guidance at the point most relevant to them. Orient – agree the purpose and define principles: This step helps leaders state what they hope AI will contribute to their journalism, audiences and ability to sustain their work. It also establishes the principles that should apply to any use. Assess – understanding your starting point: helps to identify their stage of AI adoption, governance orientation, risk exposure and priority gaps. Decide – turns principles into practical leadership questions and choices/decisions across six areas: Set priorities for value and financial sustainability Assign responsibility and approval Protect editorial standards and trust Choose an application and design a trial Protect information and choose suppliers Support staff through the change Act – make an action plan: offers a template to design that first 90-day action plan Eeman referenced: name an owner, assess, prioritise use cases, adopt a short policy and review. […]",
       "source": "WAN-IFRA"
     },
     {
-      "id": "https://wan-ifra.org/?p=124340",
-      "title": "UNESCO endorses Guidance on Fair Compensation for News",
-      "link": "https://wan-ifra.org/2026/11/unesco-endorses-guidance-on-fair-compensation-for-news/",
-      "published": "Fri, 27 Nov 2026 19:05:13 +0000",
-      "summary_raw": "Governments meeting at UNESCO in Paris last week endorsed principles for how digital platforms and AI companies should compensate publishers for the journalism they use. For publishers, it is a clear signal from governments: those who build their products on journalism must help sustain it.",
-      "content_text": "For two decades, publishers invested in journalism and platforms helped audiences find it. AI chatbots that answer questions directly have broken that bargain. Governments have now agreed on the principles for a new one, set out in UNESCO’s Guidance on Fair Compensation for News. They include: Fair value: Journalism should be recognised for the economic and public value it creates. • Choice and consent: Publishers should be able to decide how their work is used, including for different purposes. • Transparency and attribution: Technology companies should explain how they use journalism, credit it properly and help audiences find the original sources. • Fairness and independence: Compensation frameworks should address power imbalances and protect media diversity, smaller publishers and editorial independence. The endorsement came from the IPDC Council , the body that governs UNESCO’s International Programme for the Development of Communication. It is made up of 38 UNESCO Member States, elected by UNESCO’s General Conference and chosen to represent all world regions. The Council sets the programme’s policy and priorities and keeps them in line with UNESCO’s wider agenda. The Council was presented on Friday, in its biennial session, with the Draft Guidance, a document resulting from extensive stakeholder work over the last year. The basis of the effort was the Windhoek+30 Declaration : Information as a Public Good, endorsed by UNESCO’s General Conference (2021), which recognised that access to reliable information is a cornerstone of democratic societies and sustainable development. Developed under the leadership of the M20 Secretariat with ALT Advisory and the GIBS Media Leadership Think Tank , the Guidance brings Global South expertise to the centre of the fair compensation debate. The GIBS Think Tank is no newcomer to the issue: in 2023 it convened the Johannesburg conference that adopted the “ Big Tech and Journalism: Principles for Fair Compensation “. The process included 69 survey responses from 43 countries, three regional consultation roundtables with over 120 participants, 28 written submissions, 19 expert interviews conducted before and after drafting and more than 230 detailed recommendations from contributors. WAN-IFRA was part of this project from its very inception and actively participated in all stages of the process. In September, our CEO Stig Ørskov backed the draft in Project Syndicate , arguing that UNESCO’s guidelines deserved broad global support. On Friday, WAN-IFRA was at UNESCO to make that case before the Member States. “UNESCO’s guidance recognises what publishers have long known: the sustainability of journalism cannot be left to private bargaining alone,” Ørskov said. […]",
-      "source": "WAN-IFRA"
+      "id": "https://www.poynter.org/?p=1213036",
+      "title": "What’s in a name? Trump wants everyone to stop calling AI artificial intelligence",
+      "link": "https://www.poynter.org/commentary/2026/super-intelligence-trump-fox-news-executive-order/",
+      "published": "Mon, 30 Nov 2026 12:30:03 +0000",
+      "summary_raw": "So what was President Donald Trump complaining about over the weekend? That a Fox News host was using the phrase “artificial intelligence” instead of what he wants it called: “super […]",
+      "content_text": "",
+      "source": "Poynter Institute"
     },
     {
-      "id": "https://wan-ifra.org/?p=124289",
-      "title": "Fewer, but better stories: Rethinking the value of journalism",
-      "link": "https://wan-ifra.org/2026/11/fewer-better-stories-rethinking-the-value-of-journalism/",
-      "published": "Fri, 27 Nov 2026 11:00:38 +0000",
-      "summary_raw": "The next phase of newsroom transformation may be less about mastering the latest technology and more about rediscovering what makes journalism valuable. That's the practical experience Amalie Kestler, Editor in Chief of Danish daily Politiken, gained from an intensive three-year newsroom overhaul.",
-      "content_text": "For journalists to collaborate effectively, they need to be positioned to do so effectively. “If you want people to talk together several times an hour, sit them within speaking distance,” advises Amalie Kestler . If they need to collaborate several times a day, a short walk may be enough, she adds. It sounds almost too simple to be a strategy for newsroom transformation. Yet it is one of the practical lessons emerging from a three-year overhaul that has encompassed everything from digital-first production and audience-centred commissioning to AI-powered investigative tools. At WAN-IFRA’S Newsroom Summit in Oslo last week, Kestler outlined how Politiken moved its newsroom beyond structural change, to rethink the way journalism is developed, produced, distributed and monetised. What they did Kestler has been at the forefront of Politiken’s transformation over the past three years, marked by three distinct stages: 2023: Structural The newsroom moved to a genuinely digital-first operation, separating digital production from print production. A dedicated print unit adapted digital content for the printed newspaper. 2024-2025: Operational The newsroom redesigned its routines, meetings, deadlines and working relationships, breaking down traditional editorial silos and embedding audience user needs into the commissioning and production process. 2025-2026: Content A cross-functional team combining editorial, marketing, technology and data expertise was established to experiment with ways of improving journalism, optimising content and increasing subscriptions. Collab, connect optimise: Key insights from a total overhaul Kestler distilled Politiken’s approach: “Make the collaboration physically easy, make the learning part of the operation model, then optimise and prioritise.” 1: Proximity boosts collaboration Collaboration is not just a matter of organisational charts, meetings or management directives. It can – and should – emphasises Kestler, be built into the physical working environment. She illustrates this with the introduction of a design producer role, positioned next to the front-page editor, to ensure that visual presentation and editorial decisions could be developed collaboratively throughout the day. 2: Experimentation requires cross-functional teams – and permission to fail The newly established content development team comprises three editors, a marketing specialist and a technology and data-analyst, who were explicitly encouraged to experiment and find ways to improve and optimise journalism. Their first experiment failed. Rather than abandon the objective, they reconsidered the underlying problem – drawing attention to the value of the article – leading to the team developing new opening paragraphs of paywalled articles shown to non-subscribers. […]",
-      "source": "WAN-IFRA"
+      "id": "https://www.poynter.org/?p=1212916",
+      "title": "What the blue wave means for local news legislation",
+      "link": "https://www.poynter.org/business-work/2026/what-the-blue-wave-means-for-local-news/",
+      "published": "Mon, 30 Nov 2026 12:00:36 +0000",
+      "summary_raw": "As Congress sorts out office spaces, committee assignments and legislative priorities for the next year, policy advocates in media are doing their own research to identify areas in which they […]",
+      "content_text": "",
+      "source": "Poynter Institute"
     },
     {
-      "id": "https://wan-ifra.org/?p=124192",
-      "title": "Transformation lesson from Le Monde CEO: ‘If I had known better …’",
-      "link": "https://wan-ifra.org/2026/11/transformation-lesson-from-le-monde-ceo-if-i-had-known-better/",
-      "published": "Fri, 27 Nov 2026 10:30:57 +0000",
-      "summary_raw": "Recounting Le Monde’s transformation from a newspaper on the brink of bankruptcy to a profitable digital media business, CEO Louis Dreyfus identified one decision he regrets not making earlier: investing in video.",
-      "content_text": "“If I had known better, I would have invested in video earlier,” Louis Dreyfus , President and CEO of Groupe Le Monde, said in a Q and A at the recent Asian Media Leaders Summit , when asked which decision he wished he had made sooner in the newspaper’s digital transformation. See also: Le Monde’s ‘old-fashioned’ investment in newsroom pays off with digital growth Recalling an opportunity to launch a joint venture with the founder of French digital media company Brut, Dreyfus said he had turned it down after concluding that becoming a minority shareholder was too risky. In hindsight, he believes Le Monde should have moved earlier and invested more heavily in video and the journalists needed to produce it. “So video will be something that is the next frontier for us, and something that I should have advocated more strongly for.” More than 40 people are now working on video at Le Monde, and the average number of videos viewed each month is growing. The investment is part of a wider strategy to attract younger audiences by producing journalism in formats suited to the platforms they use. “The next step is probably to have more journalists appearing on camera. We are asking our correspondents to produce more videos. This is important for us. We have more than 22 foreign bureaus, with foreign correspondents, and we need to give their work greater visibility.” Dreyfus says journalists are encouraged to be on Instagram – to give Le Monde “a new face.” YouTube, TikTok and Snapchat audiences are growing – and there is evidence that some go on to subscribe to Le Monde. “We can attract younger generations as long as we invest in the platforms where they spend their time and are prepared to adapt our content to their formats. Dreyfus said his ambition was for Le Monde to be read more widely, both internationally and in France. He warned against becoming an elite publication that only a small section of the public could afford. He also wants to persuade fellow publishers that the future of journalism depends on investing in newsrooms and protecting editorial independence. Without that independence, he argued, readers will have little reason to pay for the content.",
-      "source": "WAN-IFRA"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259497",
-      "title": "News diary 30 November – 6 December: BBC funding hearing, Scotland Budget, Supreme Court challenge to private school fees",
-      "link": "https://pressgazette.co.uk/news/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees/",
-      "published": "Fri, 27 Nov 2026 16:18:53 +0000",
-      "summary_raw": "A look ahead at the key events leading the news agenda next week, from the team at Foresight News.",
-      "content_text": "Monday (November 30): Andy Burnham faces first grilling by Liaison Committee of senior MPs; Matt Brittin gives evidence at Public Accounts Committee hearing on BBC funding; Trial of former Philippines President Rodrigo Duterte opens at the International Criminal Court.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=259493",
-      "title": "Government backs bill to stop SLAPPs silencing journalism",
-      "link": "https://pressgazette.co.uk/media_law/government-backs-bill-to-stop-slapps-silencing-journalism/",
-      "published": "Fri, 27 Nov 2026 13:58:30 +0000",
-      "summary_raw": "Bill would provide strike-out procedure to protect public interest reporting from \"lawfare\".",
-      "content_text": "A Bill to stop the use of “lawfare” to intimidate and silence whistleblowers and journalists has been backed by the Government.",
+      "id": "https://pressgazette.co.uk/?p=259513",
+      "title": "Observer and Channel 4 defend decision to platform Huw Edwards",
+      "link": "https://pressgazette.co.uk/news/observer-and-channel-4-defend-decision-to-platform-huw-edwards/",
+      "published": "Mon, 30 Nov 2026 11:14:37 +0000",
+      "summary_raw": "Two news organisations prepare to air podcast series and documentary about Edwards.",
+      "content_text": "The Observer and Channel 4 have defended their decisions to give a platform to convicted sex offender and former lead BBC newsreader Huw Edwards despite criticism from victims’ groups, politicians and other media.",
       "source": "Press Gazette"
     }
   ],
