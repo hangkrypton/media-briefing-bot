@@ -1,64 +1,145 @@
 {
   "ai": [
     {
-      "id": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary_raw": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary_raw": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "summary_raw": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "id": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary_raw": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "summary_raw": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published": "Wed, 02 Dec 2026 01:05:00 GMT",
+      "summary_raw": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "published": "Mon, 30 Nov 2026 22:15:02 GMT",
+      "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "summary_raw": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/godaddy",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "summary_raw": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "summary_raw": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "summary_raw": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "summary_raw": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published": "Tue, 01 Dec 2026 17:01:46 +0000",
+      "summary_raw": "",
+      "content_text": "",
+      "source": "Google DeepMind Blog"
+    },
+    {
+      "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "Tue, 01 Dec 2026 16:58:29 +0000",
+      "summary_raw": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "content_text": "",
+      "source": "Google DeepMind Blog"
+    },
+    {
+      "id": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "published": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "summary_raw": "",
+      "content_text": "",
+      "source": "Google DeepMind Blog"
+    },
+    {
+      "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published": "Thu, 03 Dec 2026 05:01:31 GMT",
       "summary_raw": "",
       "content_text": "",
       "source": "Hugging Face Blog"
     },
     {
-      "id": "https://huggingface.co/blog/allenai/olmicro",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "published": "Mon, 30 Nov 2026 16:17:39 GMT",
+      "id": "https://huggingface.co/blog/allenai/molmoweb2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "Wed, 02 Dec 2026 15:59:23 GMT",
       "summary_raw": "",
       "content_text": "",
       "source": "Hugging Face Blog"
     },
     {
-      "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published": "Mon, 30 Nov 2026 15:10:01 GMT",
+      "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published": "Wed, 02 Dec 2026 15:06:47 GMT",
       "summary_raw": "",
       "content_text": "",
       "source": "Hugging Face Blog"
     },
     {
-      "id": "https://huggingface.co/blog/nvidia/autofa",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "published": "Mon, 30 Nov 2026 13:56:10 GMT",
+      "id": "https://huggingface.co/blog/voice-code-bench",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "summary_raw": "",
+      "content_text": "",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "Tue, 01 Dec 2026 15:50:26 GMT",
       "summary_raw": "",
       "content_text": "",
       "source": "Hugging Face Blog"
@@ -66,95 +147,266 @@
   ],
   "tools": [
     {
-      "id": "https://journaliststoolbox.substack.com/p/dec-1-survey-what-do-you-want-from",
-      "title": "Dec. 1: Survey: What Do You Want From the Journalist’s Toolbox Moving Forward?",
-      "link": "https://journaliststoolbox.substack.com/p/dec-1-survey-what-do-you-want-from",
-      "published": "Tue, 01 Dec 2026 13:19:02 GMT",
-      "summary_raw": "Dec. 1, 2026",
-      "content_text": "We are just about to finish the 30th year of the Journalist’s Toolbox website and the sixth year of this newsletter and training videos. Now, we want to hear from you. Many of you have emailed me thoughts over the years or left comments on the newsletter or through social media, but I’d like to know more of what you need from us. If you could, fill out t… Read more",
-      "source": "Journalist's Toolbox (Substack)"
+      "id": "https://www.natesilver.net/p/the-media-has-newsletter-envy",
+      "title": "The media has newsletter envy",
+      "link": "https://www.natesilver.net/p/the-media-has-newsletter-envy",
+      "published": "Tue, 01 Dec 2026 16:25:58 GMT",
+      "summary_raw": "There’s no more free lunch. But newsletters are a better business than the legacy model they’re disrupting — if you put in the work.",
+      "content_text": "(Getty Images/Silver Bulletin illustration) Substack has always had a lot of haters, despite or perhaps because it’s a comparative success story in a perpetually turbulent industry. I have a small-ish equity stake in Substack, so I get monthly financial updates. The business is growing and looks pretty healthy to me. And its cultural footprint is outsized relative to traffic and revenue numbers. If you combined every Substack together — which, actually, I’m not sure you should 1 — it is probably one of the two most influential publishers in the United States, in my view. Yes, more influential than The Atlantic, the Wall Street Journal or the Washington Post; the only real contender is the New York Times. I’ve shared that quick characterization of Substack’s financials here and on Twitter without having asked ownership’s permission to correct misinformation posted by the Substacker (among other things) Taylor Lorenz, who inaccurately claimed that platformwide paid subscriptions were down “per data”. For the rest of this newsletter, I’ll stick to publicly available numbers. That data suggests that, despite some recent discourse about whether we’ve hit “peak newsletter,” the platform continues to grow while others stagnate or shrink: I’ll acknowledge that web traffic estimates are notoriously unreliable. Having been in the content business for more than 20 years, the only indicator I really trust is subscriber revenue hitting your Stripe account. But based on independent estimates, the number of U.S. web visits to Substack.com URLs in October 2026 had increased by 81 percent as compared to two Octobers ago. By comparison, web traffic at the Washington Post and CNN has shrunk by almost half over the same window. The New York Times and Wall Street Journal look better and deservedly so because they’ve doubled down on their journalism while the Post has hollowed out its newsroom . Still, their web traffic is flat. Substack is a major outlier in a positive direction. Share Legacy media's self-inflicted wounds Some of the dismissiveness toward Substack is because it’s profoundly disruptive to the pecking order at legacy publishers. It’s not a large cohort, but superstar journalists and pundits can earn something closer to their true marginal revenue product by going independent, sometimes multiples of their newsroom salaries, giving them more leverage in contract negotiations. There are also other perks, like having the freedom to call your own shots and set your own journalistic standards. These must be weighed against the drawbacks. The American health insurance system is a mess if you work for yourself. And at Substack, fallow periods tend to be punished by declining subscriber revenues. It’s a platform for industrious people with Big Blogger Energy : people who can write quickly and consistently without much editing help. I’m also aware that Substack and other newsletters reward certain types of writers more than others. […]",
+      "source": "Nate Silver"
     }
   ],
   "market": [
     {
-      "id": "https://wan-ifra.org/?p=124463",
-      "title": "Apple’s Siri AI deals with publishers send a positive signal",
-      "link": "https://wan-ifra.org/2026/12/apples-siri-ai-deals-with-publishers-send-a-positive-signal/",
-      "published": "Tue, 01 Dec 2026 11:02:59 +0000",
-      "summary_raw": "Better late than never? Apple's announcement that it has struck licensing deals with publishers is hopefully a sign of things to come. These agreements recognise the role of professional reporting in AI answers. The next test is whether they deliver meaningful value for publishers, and extend beyond the initial partners.",
-      "content_text": "(Updated with Guardian Media Group’s reaction at 14.15 CET) Apple announced yesterday that it has struck commercial partnerships with a number of news organisations to bring current and archive reporting into Siri AI’s answers. Publishers involved include Associated Press, The Atlantic, Australian Broadcasting Corporation, Axios, BBC, The Chosun Daily (South Korea), CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, RNZ, Sports Illustrated, Telegraph, Toronto Star, The Washington Post, USA TODAY Co. (which includes USA TODAY), plus local publications such as The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean. Apple says Siri responses will include links to the sources used. “Apple’s agreements send an important signal: journalism has value, and its use in AI should involve permission, payment and attribution,” said Ezra Eeman, WAN-IFRA’s Director of AI & Innovation. “The real test is whether this becomes a sustainable opportunity for the wider news industry, beyond a handful of large publishers in predominantly English-speaking markets.” The Information reported publishers are paid from a revenue pool, based on how much their content is used and sourced. Douglas McCabe, chief strategy and business development officer at Guardian Media Group, told us: “We are excited about this expansion of our partnership with Apple. It allows us to experiment with different ways to increase access to the Guardian’s journalism. We are selective in our approach to AI licensing and partnerships, and believe that a fair market ecosystem will ensure the model for quality journalism remains sustainable in the long run.” AP’s chief revenue officer, Kristin Heitmann, welcomed the agreement, calling for “commercial models that both protect intellectual property and provide fair compensation.” Michael Reed, USA TODAY Co. Chairman and Chief Executive Officer, said: “Apple values intellectual property and understands that accurate answers start with trusted journalism. Partnerships like this one recognize the value of what our newsrooms create every day and bring that reporting to audiences in new ways.” The News/Media Alliance in the US also welcomed the announcement. President and CEO Danielle Coffey described the partnerships as an example of “responsible and authorized use”, while also calling for their expansion to publishers of all types and sizes. In September, Apple released a major overhaul of Siri, powered by its next generation of Apple Intelligence, so therefore named Siri AI. It was its first major upgrade in nearly two years, primarily adding personalised context features. Clearly many of these announced publisher deals have been in the works on the back of this development. […]",
-      "source": "WAN-IFRA"
+      "id": "https://www.ire.org/?p=211297",
+      "title": "New $5,000 IRE and University of Florida Award honor journalists who use public records and data to serve their communities",
+      "link": "https://www.ire.org/2026/12/02/new-5000-ire-and-university-of-florida-award-honor-journalists-who-use-public-records-and-data-to-serve-their-communities/",
+      "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary_raw": "Dec 2, 2027 — Right now, all around the globe, local reporters are cross-checking court records, building spreadsheets no one else has, or waiting on government documents that could change their community. Investigative Reporters & Editors (IRE) and the University of Florida College of Journalism and Communications are adding two new categories to the IRE…",
+      "content_text": "Dec 2, 2027 — Right now, all around the globe, local reporters are cross-checking court records, building spreadsheets no one else has, or waiting on government documents that could change their community. Investigative Reporters & Editors (IRE) and the University of Florida College of Journalism and Communications are adding two new categories to the IRE Awards to celebrate that work. The new IRE University of Florida Award for Local Investigations Using Data and Public Records will be awarded in two categories: small/medium news organizations and large news organizations. Each award will come with a $5,000 prize. “Public records are essential for investigative reporters,” said IRE Executive Director Jonathan Kealing. “We’re excited to be able to recognize exceptional work using these records not only with a new IRE Award, but also with a generous cash prize thanks to this new partnership with the University of Florida. We’re grateful for Florida’s support and to the Dingman estate that made the prize possible.” These two awards, made possible by the estate of Lorraine Dingman, will be individual categories within the overall IRE Awards, which will be open for nominations beginning Dec. 9. The awards will recognize the top investigative stories that make substantial use of public records to shed light on wrongdoing, injustice or corruption affecting a local community. To be eligible for the awards, you have a current IRE membership good through June 30, 2027. For five decades, IRE has trained journalists to request, analyze and report from public records and to use data in their stories. These awards celebrate what that work makes possible: residents who know more about the institutions that serve them and the people in power who are held accountable to them. Winners will be announced as part of the annual IRE Awards and recognized at IRE’s conference in Phoenix, Arizona in June, 2027.",
+      "source": "IRE (Investigative Reporters & Editors)"
     },
     {
-      "id": "https://www.niemanlab.org/?p=255426",
-      "title": "Meet the first-ever senior editor of talent partnerships at The Guardian U.S.",
-      "link": "https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/",
-      "published": "Mon, 30 Nov 2026 20:08:20 +0000",
-      "summary_raw": "As the first-ever senior editor for talent partnerships at The Guardian U.S., Louise Bokkenheuser has been charged with finding new readers by collaborating with outside writers with large followings. That includes a lot of work and cross promotion on Substack, where The Guardian U.S. has collected more than 22,000 subscribers in its first month. The...",
-      "content_text": "As some newsroom roles go the way of the dinosaurs, brand-new jobs are being born. An occasional series of Q&As with people who are the first to hold their title in their newsroom. As the first-ever senior editor for talent partnerships at The Guardian U.S., Louise Bokkenheuser has been charged with finding new readers by collaborating with outside writers with large followings. That includes a lot of work and cross promotion on Substack, where The Guardian U.S. has collected more than 22,000 subscribers in its first month. The new role is one part of a multi-pronged effort to grow The Guardian’s direct audience and the number of people who come to its owned channels, said deputy editor and head of strategy Jane Spencer. Also this year, The Guardian launched its first U.S.-produced video podcast ( Stateside with Kai and Carter ), adding to other video-first offerings like Today in Focus , It’s Complicated , and short-form videos from the Australia-based off-platform host Matilda Boseley . The Guardian, one of the biggest free global publishers, now has about 50 million unique readers a month — and staff there are eager to tell you that’s ahead of The Wall Street Journal, and that The Guardian gets more U.S. page views than The Washington Post. The outlet, backed by The Scott Trust, has a not-for-profit model and roughly half of its revenue comes from readers. In an annual report released in September, The Guardian reported having 1.4 million paid digital supporters, including 500,000 in the U.S. and Canada. There are precedents for the talent-partnership work, of course. The blogrolls and link swaps from the internet days of yore come to mind, as well as, more recently, dropping an outside episode on an existing podcast feed. But with the rise of AI and corresponding traffic disruptions , the work has become more urgent for news publishers. Bokkenheuser held a number of big jobs — international executive editor of HuffPost, senior editor at Politico Europe, and global editor at Mashable — before leaving news to earn an MFA. (“There was a lot of promise in digital-first publications, and there was also a lot of heartbreak.”) I spoke to her about the “existential problem” posed by AI, what The Guardian U.S. looks for in writers, and what drew her back to journalism. Our conversation has been edited for length and clarity. Sarah Scire: What did talent partnerships look like at The Guardian before this role? In other words, how first is this position? How new is this work to The Guardian U.S.? Louise Bokkenheuser: At The Guardian, what we want to do is counter the challenges that AI brings, in terms of search in particular. We see across the publishing world that a lot of publishers have been severely impacted by AI summaries. Search has basically disappeared as a form of discovery for our readers, and that can be an existential problem if we’re not careful. So we have to figure out new ways for people to actually find us. […]",
+      "id": "https://www.ire.org/?p=211300",
+      "title": "How We Investigated the Hidden Costs of the World’s Farmed Seafood",
+      "link": "https://www.ire.org/2026/12/01/how-we-investigated-the-hidden-costs-of-the-worlds-farmed-seafood/",
+      "published": "Tue, 01 Dec 2026 21:16:13 +0000",
+      "summary_raw": "How We Investigated the Hidden Costs of the World’s Farmed Seafood By Ian Urbina, The Outlaw Ocean Project | Published December 1, 2026 In late August 2019, a reporting team from The Outlaw Ocean Project went to sea with a patrol by Gambian Navy and Fisheries officers on board a Sea Shepherd ship. Onboard inspections…",
+      "content_text": "How We Investigated the Hidden Costs of the World’s Farmed Seafood By Ian Urbina, The Outlaw Ocean Project | Published December 1, 2026 In late August 2019, a reporting team from The Outlaw Ocean Project went to sea with a patrol by Gambian Navy and Fisheries officers on board a Sea Shepherd ship. Onboard inspections on a half dozen Chinese trawlers revealed subpar living conditions. On the Lu Lao Yuan Yu 010, for example, a worker recounted to a reporter that his ship had broken the law and fished in banned areas. When asked why he was willing to reveal the ship’s violation, he said, “Follow me.” He led the reporter up two levels to the roof of the wheel room, where the captain worked, and revealed a large nest of crumpled newspapers, clothing, and blankets. It was there, he said, that several crew members had been sleeping for the past several weeks, ever since the captain hired more workers than the ship could accommodate. “They treat us like dogs,” the worker said. This vessel was catching sardinella not to be sold at a local fish market but to be turned into fishmeal, a yellow flour created by pulverizing fish and cooking it at high temperatures, and used in feed for farmed seafood and other livestock for Western consumers. The appalling working conditions on the Lu Lao Yuan Yu 010 offer a window into how the feed that powers most of the global aquaculture industry comes with a huge variety of hidden costs obscured from the final consumer. Over the past five years, an international team of more than 70 journalists worked with The Outlaw Ocean Project to examine the largely unaccounted-for toll of using food for feed. We focused on one of the world’s most important feed ingredients: fishmeal. Consisting of two dozen stories and documentary films, the Food for Feed investigation offers a sobering picture of what fish-farming really entails, including forced labor, avoidable worker deaths, rampant stench, lost livelihoods, civil unrest, illegal fishing, food insecurity, and species disappearance. Obscured behind aquaculture’s well-marketed reputation for sustainability and clever, eco-friendly adaptation, most of these ills have remained invisible to the consumers of farmed fish. Until now. Aquaculture, or seafood farming, was meant to ease pressure on the oceans. By raising fish, fewer would need to be taken from the wild—or so the logic went. In practice, the opposite has occurred. More than a fifth of all marine life removed from the oceans is used for feed, primarily for farmed fish. And demand for farm-raised fish is increasing. More than half of the seafood eaten globally comes from aquaculture, which is a $313-billion industry and the fastest-growing segment of global food production. The Outlaw Ocean Project is a non-profit news organization that produces high-impact investigative stories about crimes on the watery two-thirds of our planet. These crimes affect the more than 50 million people who work offshore. […]",
+      "source": "IRE (Investigative Reporters & Editors)"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255625",
+      "title": "The year AI upends the natural order",
+      "link": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/",
+      "published": "Wed, 02 Dec 2026 20:17:30 +0000",
+      "summary_raw": "2027 will be the year when the rules change. Or more precisely, the year we see the rules change; they’ve already changed. While we’ve been focused on the every-two-week cycle of new! and better! and astonishing! capabilities of AI systems, we’ve been paying less attention to how much they’ve started to upend the structures and...",
+      "content_text": "2027 will be the year when the rules change. Or more precisely, the year we see the rules change; they’ve already changed. While we’ve been focused on the every-two-week cycle of new! and better! and astonishing! capabilities of AI systems, we’ve been paying less attention to how much they’ve started to upend the structures and systems and processes we’ve come to think of as the natural order. I think next year is the year that all becomes apparent — and not necessarily in a good way. In the non-journalism world, we’ve seen what agentic systems are increasingly capable of doing in finding (and exploiting) unpatched bugs in code; but just as important a change has been the economics of hacking — and that has transformed the target environment. Talented hackers used to be rare (and presumably expensive); you set them off only on high-value targets. But now hacking is cheap, and that changes the calculus — and potential use cases. Who would have thought you would need to defend grocery store refrigerators from hackers trying to raise their temperatures and spoil food? And then more ominously, to try the same thing to France’s blood supply? In the world of information, we worry about what AI might do in terms of creating deepfakes and propaganda at scale, but there’s a more dangerous use case that the technology enables. In the pre-AI world, seeding misinformation meant not just creating false narratives, but also finding channels people trusted to distribute propaganda through. That was hard work, and sometimes required years of building networks and relationships you could seed falsehoods through. With Gen AI, that “attack surface” migrates upstream; what matters now is getting an AI system to ingest your misinformation; you can free-ride on its distribution and presumed trust with users. That moves the battle over misinformation to new arenas. Most new technologies initially take a path of fitting into existing workflows and models of the world before people realize they actually enable entirely new capabilities and processes. When electricity came, we simply swapped it in for water or steam power and left the factory floor, belts hanging off a central piston, largely unchanged for decades — until we realized we could power individual machines instead of turning on and off an entire factory. When computers came, we used them as glorified typewriters until we understood the power of networking them. These transitions took decades; this one will happen much faster, not least because much of what AI touches is code and software and information, and that can change faster than buildings and factory floors. So far, we’ve mostly used AI systems to help us do what we currently do, only better, faster or cheaper: copy editing, or suggesting headlines, or writing summaries, for example. […]",
       "source": "Nieman Lab"
     },
     {
-      "id": "https://www.niemanlab.org/?p=255524",
-      "title": "Apple will pay publishers to feature news in Siri AI answers",
-      "link": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
-      "published": "Mon, 30 Nov 2026 19:36:23 +0000",
-      "summary_raw": "To make Siri AI responses “more timely and accurate,” Apple will begin paying publishers for news content, the tech company announced on Monday. “Through these partnerships, past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses within Siri AI,” according to a press release. Publishers will...",
-      "content_text": "To make Siri AI responses “more timely and accurate,” Apple will begin paying publishers for news content, the tech company announced on Monday. “Through these partnerships, past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses within Siri AI,” according to a press release. Publishers will reportedly be paid based on how much their content is used . Apple did not respond to a request for comment. The first group of publishers includes the Associated Press, The Atlantic, the Australian Broadcasting Corporation, Axios, the BBC, South Korea’s The Chosun Daily, CNN, Condé Nast, The Globe and Mail, The Guardian, Hearst, Los Angeles Times, Newsmax, People Inc., Postmedia, Radio New Zealand, Sports Illustrated, The Telegraph, The Toronto Star, The Washington Post, USA Today, and USA Today Co.-owned local publications such as The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean. Apple expects to add more publishers — including additional global and regional publishers to deliver more “locally relevant content” — in the near future. The press release states that “when users ask Siri AI for information, responses include links to the sources referenced to generate the answer. This provides an easy way for users to tap and explore topics in more depth, directly on the publisher’s platform.” When I asked Siri AI for Monday’s news, news from the weekend, and news around Boston, it answered reasonably well. Linking to the relevant news articles was another story. For the Boston query, it linked to the homepages of The Boston Globe and the local CBS and NBC affiliates in Boston. (None are on Apple’s initial list of news publishers.) When asked about the day’s top news, Siri AI named the end of the 2026 hurricane season, Amazon’s re:Invent conference , a breakdown in talks to form a unity government in Israel, a White House statement on Nvidia export controls, and reports North Korean leader Kim Jong Un will visit China. The only two sources linked were a USA Today Co. piece via Yahoo News and a roundup from DailyAI . Siri AI also failed to include any citations or links for what it identified as the weekend’s top three stories: the United Fidelity Bank seizure, Iranian threats to U.S. data centers, and Spain’s rightward political shift. The only two links out were to a South African news site The Profiler ( about South Africa assuming the presidency of a United Nations conference ) and to a press release about a fairly niche item on supply chain activity. You can read the press release here .",
+      "id": "https://www.niemanlab.org/?p=255579",
+      "title": "Newsroom AI agents should help people talk about the news",
+      "link": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/",
+      "published": "Wed, 02 Dec 2026 20:17:29 +0000",
+      "summary_raw": "In 2027 newsrooms will start deploying AI agents into their own community channels and discussion forums. These agents might offer alternative perspectives, draw links to related coverage, and provide additional context on stories, deepening understanding and engagement. Unlike existing chatbots on webpages, or MCP connectors to a newsroom’s archives, the new agents will go beyond...",
+      "content_text": "In 2027 newsrooms will start deploying AI agents into their own community channels and discussion forums. These agents might offer alternative perspectives, draw links to related coverage, and provide additional context on stories, deepening understanding and engagement. Unlike existing chatbots on webpages, or MCP connectors to a newsroom’s archives, the new agents will go beyond on-demand tools to being a proactive presence in groups. This means the agent can help moderate discussion, refer back to points made in past conversations, and infer new reporting avenues to feed back to journalists. Newsrooms will need to do more than just write new editorial standards to govern what their agents say. They will also have to develop interaction standards to shape how those agents act. More radically, this exercise should spur journalists to become more intentional in how they convene and show up in spaces where people gather. Places like the family dinner table, the group chat or the office water cooler have long been where news is interpreted, made sense of, and integrated into people’s lives. Yet modern news experiences are designed as solo activities undertaken by individual users. We create products for news to be consumed, rather than socialized and passed on. What if we did not create groups and forums primarily as channels to get people to read more news, more regularly? Instead, could we re-orient community forums to equip their members to become sensemakers and facilitators in their own groups? A newsroom AI agent, in this case, might suggest questions based on the reporting that open a conversation, or help people rehearse tricky conversations. There is precedent for this. Farm Radio Forum ran from 1941–1965 in Canada as a national listening-discussion group project. The project sent a weekly discussion guide to the roughly 1,600 forums registered across the country, established roles within the group such as a convener and a secretary, and built a feedback loop by reading out some of the reported-back discussions on air the following week. With its motto of “Read, Listen, Discuss, Act,” the project’s goals went beyond simply informing rural Canadians, and its efforts focused accordingly on helping groups process the news and develop their own responses and solutions. “Anybody can ask a question but not everybody can ask a good question. Questions for group discussion are particularly hard to do well, as we have found out in Farm Forum,” a planning document noted . News organizations committed to reconsidering how they show up in communal spaces can learn from historical examples like the Farm Forum and from how others are designing such gatherings today. There is a rich body of knowledge around participatory theatre methods , co-creation practices , and asset-based community development approaches . […]",
       "source": "Nieman Lab"
     },
     {
-      "id": "https://www.poynter.org/?p=1213109",
-      "title": "Joe Biden has a No. 1 best-seller, but sales are meager",
-      "link": "https://www.poynter.org/commentary/2026/joe-biden-memoir-sales-slow/",
-      "published": "Tue, 01 Dec 2026 12:30:02 +0000",
-      "summary_raw": "Before we get started today, I have a special message for all Poynter Report readers. A special opportunity to support Poynter’s journalism Few industries have undergone as much upheaval over […]",
+      "id": "https://www.niemanlab.org/?p=255566",
+      "title": "Everyone will try to credential news creators in 2027. Nobody should.",
+      "link": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/",
+      "published": "Wed, 02 Dec 2026 20:17:25 +0000",
+      "summary_raw": "In 2027, several competing entities will claim the ability to define or credential people who share or produce news in the creator ecosystem. It’s a conversation happening across the journalism industry, in creator networks, inside statehouses and political parties, at tech platforms, in academia — and yes, even with the consumers we’re all trying desperately...",
+      "content_text": "In 2027, several competing entities will claim the ability to define or credential people who share or produce news in the creator ecosystem. It’s a conversation happening across the journalism industry, in creator networks, inside statehouses and political parties, at tech platforms, in academia — and yes, even with the consumers we’re all trying desperately to reach. And while a lot of it comes in the shape of “Is [insert name here] really a journalist?,” what we should actually be asking is: “Who decides (and how) whether somebody is producing credible information?” That question is of particular interest as we catapult out of the midterms into the next 2028 presidential election cycle. The Democratic National Committee has already announced plans for its 2028 debates, including the fact that they’ll be “incorporating creators and influencers into the debate process.” How will the DNC decide who makes the cut? I hope they have a solid plan because they have to do it soon. The first debates are planned for June and July, just six months away. And whoever makes that call is essentially going to be defining credible political media heading into 2028. Should the DNC or RNC have the power to decide who is considered journalistic or credible? Should anyone? And what is the bar? The argument I often hear about news creators like Aaron Parnas (whom I’ve invited to keynote an upcoming March 30 event, Covering Washington in the Creator Era ) and others who didn’t get their start in traditional media is that they’re not doing original reporting, but just commenting on others’ work. But that test is a bit of a MacGuffin . Columnists do the same thing: Home in on something in the news that they want to explain to an audience in a way that brings that audience around ultimately to their point of view. We call that journalism when it’s Ezra Klein doing it in The New York Times, so why not Aaron Parnas on TikTok? It would be irresponsible to not recognize and legitimize the role being played by the growing bench of non-traditional news and information providers on these platforms — people like Parnas, Carlos Eduardo Espina (who rightly faced some tough ethical questions this year), V. Spehar and the growing army of local news creators . They may not have trained as journalists, but they are seen as news providers by their audiences, many of which eclipse those of legacy media. As of 2026, Pew Research reports more than half of U.S. adults say they get their news from social media at least sometimes. We need to find a way to define what responsible work looks like on these platforms for all carriers of news on these platforms: journalists who come out of newsrooms now working independently and the people who find themselves caring passionately about the news, creating content, and growing large audiences who are interested in their take. […]",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255555",
+      "title": "A critical year for keeping the opposition honest",
+      "link": "https://www.niemanlab.org/2026/12/a-critical-year-for-keeping-the-opposition-honest/",
+      "published": "Wed, 02 Dec 2026 20:17:23 +0000",
+      "summary_raw": "For almost nine of the last 12 years, Donald Trump has been the dominant figure in American politics. That era seems now to be beginning to draw to a close. To be sure, there will be more damage, perhaps even greater chaos as Trump ages in place. But other forces are ascendant, seemingly more powerfully...",
+      "content_text": "For almost nine of the last 12 years, Donald Trump has been the dominant figure in American politics. That era seems now to be beginning to draw to a close. To be sure, there will be more damage, perhaps even greater chaos as Trump ages in place. But other forces are ascendant, seemingly more powerfully than at any time since the re-election of Barack Obama. One of the critical jobs of the press, especially in 2027, will be to apply the skepticism without cynicism and disciplined inquiry while maintaining a sense of proportionality that marks the best journalism. That doesn’t mean letting up on the great work that has uncovered rampant corruption, and seen that finally break through as a widespread public concern. Nor does it mean accepting increasingly erratic behavior as normal. We can walk and chew gum. What will this entail? Reporters need to learn from the era perhaps now concluding. One lesson is that the American people have grown enormously intolerant of what would qualify historically as fairly modest inflation. So big spending initiatives without significant tax increases should be cast as the political time bombs they are, rather than the Christmas presents they may be presented as. Another is that supposed magic policy bullets often cause significant collateral damage. A perfect example, in my view, is the potentially disastrous National Popular Vote Compact that is being offered as a shortcut to abolishing the Electoral College. It deserves skeptical coverage that considers its many limitations , including the potential to heighten polarization and fragmentation, as well as the election of a national leader with the support of an unprecedentedly limited plurality of support. Corruption has been concentrated recently in one party, and even more in one extended family. But there is no law of physics that will keep it in those channels. Remember Senator Bob Menendez, New York Mayor Eric Adams and Rep. Henry Cuellar, all Democrats (even though Trump excused the alleged crimes of the latter two). The 2028 presidential campaign, with truly open nomination battles in both parties for the first time since 2016, and with less of a dominant early front-runner in either party than at any time in the history of modern elections , will make 2027 a more critical year for political journalism than any in recent memory. We owe it to voters to bring to the Democratic candidates the same sort of scrutiny that has been appropriately applied to JD Vance and Marco Rubio. (And if Republican alternatives from outside the Trump orbit appear, we need to extend that scrutiny to them as well.) So, for instance, while I happen to like and admire former Transportation Secretary Pete Buttigieg, I would love to read a serious investigation of how much if any of the mess in the air traffic system may be his responsibility, and what that says about his capabilities as a public manager. […]",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255572",
+      "title": "Local news learns to finish the job",
+      "link": "https://www.niemanlab.org/2026/12/local-news-learns-to-finish-the-job/",
+      "published": "Wed, 02 Dec 2026 20:17:20 +0000",
+      "summary_raw": "Before I started Planet Detroit, I spent 15 years as a community planner in county government in Metro Detroit. I worked mostly on local environmental issues like wetlands and watershed management, trails and recreation, land conservation, and multimodal transportation. Most of that job came down to getting information about local resources into the hands of...",
+      "content_text": "Before I started Planet Detroit , I spent 15 years as a community planner in county government in Metro Detroit. I worked mostly on local environmental issues like wetlands and watershed management, trails and recreation, land conservation, and multimodal transportation. Most of that job came down to getting information about local resources into the hands of people who could use it. That included residents, small conservation and advocacy groups, and the numerous small cities and townships that didn’t have professional planning staff of their own. The information existed, but it was not easy to find. Wetlands maps, natural features inventories, zoning data across dozens of municipalities. Some lived in filing cabinets; some sat on servers with no public-facing portal. You had to know who to call. I moved into journalism in part because I wanted to help people better understand how environmental issues impact their lives. But in journalism, I saw the same problem take on a new shape. After finishing a permit for a polluting facility, readers wanted to know where other polluting facilities are located, who was making decisions, and how they could weigh in. The answer was often three clicks deep on an agency website, if it was even online at all. I saw that, much like public transit, journalism has a last-mile problem. We stop short, telling people about an important issue, or that a decision is coming, then leave them to work out when the meeting is, how to comment, who to call, or where to find out more. As a field, it’s our responsibility to finish the job. We alone have the unique opportunity and responsibility to offer a clear pathway for participation in the civic decisions we write about — and that shape their lives. And in local news, we are in a position to provide that information at exactly the right moment: after they’ve learned about something that affects their life or their community. Tom Rosenstiel makes the case in his book The Next Journalism . In a November interview, he said, “Instead of thinking that our job is to alert a passive public to things they should know, we should define our mission as helping people live their lives and improve their communities.” This is why Planet Detroit built our Civic Action Toolbox, and why we are now building it for other newsrooms. When a reader learns about something happening in their community, they may be upset (or inspired). But for the most part, the “next step” or “so what” options journalism gives them have amounted to little more than a platform for venting outrage in comment sections or on social media. As we have seen, that does little more than inflame divisions and contribute to anger, polarization, and overall declining trust in institutions. There’s a third way. […]",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255588",
+      "title": "Mistrust of national outlets will grow",
+      "link": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+      "published": "Wed, 02 Dec 2026 20:17:19 +0000",
+      "summary_raw": "During the evening of November 13th, a systems outage led the FAA to ground all flights nationwide, affecting thousands of travelers and causing chaos at airports all around the nation for hours. The next morning, I was chatting with several of my journalistic colleagues and asked what they thought caused the outage. Their response was...",
+      "content_text": "During the evening of November 13 th , a systems outage led the FAA to ground all flights nationwide, affecting thousands of travelers and causing chaos at airports all around the nation for hours. The next morning, I was chatting with several of my journalistic colleagues and asked what they thought caused the outage. Their response was universally blasé, with one remarking, “These days, I maintain a news fast during the weekends, unless a major crisis occurs.” They hadn’t read a single article about the ground stop and didn’t display any curiosity. This is a significant change that is already affecting journalism: the bar for what constitutes a crisis in our industry is sky high now. Before January of 2025, my colleagues and I would be obsessively following the news of a nationwide ground stop; we would refresh our screens again and again, perhaps get on the phone to call every airline expert we know. Now, after two years of crises that equal or surpass the seriousness of stories like 2015’s debate over same sex marriage, Stormy Daniels in 2016, or the Mega Millions jackpot in 2018. Crises in 2027 and beyond will not be covered with the same thoroughness as in the past, with new stories that investigate new angles or reveal new discoveries appearing for weeks after the initial incident. Instead, they will disappear from the front pages quickly. I will assume that many others will make predictions about AI, so I’ll avoid that issue and, for my second prediction, focus on the industry itself. I think the gulf between local and national outlets will expand exponentially. Americans of all ages tend to trust local news organizations more than national sources, even though that trust has weakened in the past few years. During the second Trump administration, though, we’ve seen the creation of more hyper-local newsrooms, like The 51 st in DC, and organizations that support small newsrooms, like the Tiny News Collective. Taken together with the tendency among young people to gather their news from social media, it means that small, hyper-local teams with journalists who use social media naturally and intuitively will be best placed to gain the trust and attention of Gen Z readers. Mistrust of national outlets will grow, especially as many are now owned by billionaires like David Ellison and public opinion on the extremely wealthy has soured. Older people may continue to watch CNN, but Gen Z will not. When it comes to news, corporate-owned is more and more coming to mean untrustworthy in the minds of Americans. The outlets best positioned to survive will be local and will post updates on Instagram, TikTok, and Twitter-alternatives like Bluesky. Celeste Headlee is an assistant professor at Morgan State University’s School of Global Journalism and Communication.",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255643",
+      "title": "Creator collaborations will price out most of news media",
+      "link": "https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/",
+      "published": "Wed, 02 Dec 2026 20:17:17 +0000",
+      "summary_raw": "Newsrooms that didn’t collaborate with creators last year, or the year before, now have a bit of a pickle on their hands. Why? Because they missed the moment when a lot of this audience-grabbing talent was actually affordable. As creator infrastructure grows and top talent bulks out their teams, the kinds of deals newsrooms could...",
+      "content_text": "Newsrooms that didn’t collaborate with creators last year, or the year before, now have a bit of a pickle on their hands. Why? Because they missed the moment when a lot of this audience-grabbing talent was actually affordable. As creator infrastructure grows and top talent bulks out their teams, the kinds of deals newsrooms could once afford, like presenter fees or one-off video partnerships, will only be possible with creators who have smaller engaged audiences. Those working at the top of their game have professionalized and scaled. On the one hand, this is great news for newsrooms — it lowers the risk of creator burnout and raises the chances of clean processes and problem-free output. On the other hand, jointly owning IP, co-developing series, or paying not just for a presenter but for the production and distribution fee, too, is going to be unaffordable for newsrooms whose leaders still think video and social media are about ephemera, brainrot, and low-value content. As a result, the budgets many newsrooms allow for these projects can’t possibly attract the intended talent, or results, the newsroom actually needs. Many creators working hard and still nurturing smaller audiences may even ignore bigger newsroom opportunities if they feel like they’d make the same revenue on their livelier, albeit smaller, personal journalism business where they can own all the IP. Newsroom prestige is disappearing — so will news bosses pay up, or offer creators novel services, to keep playing the game? Sophia Smith Galer is a creator, journalist, and founder of social media consultancy Viralect.",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255617",
+      "title": "A California policy byproduct toughens up independent publishers",
+      "link": "https://www.niemanlab.org/2026/12/a-california-policy-byproduct-toughens-up-independent-publishers/",
+      "published": "Wed, 02 Dec 2026 20:17:16 +0000",
+      "summary_raw": "One of my long-running pieces of advice for LION members and those we help with our Audits program has been a boring piece of business blocking and tackling: Carry media liability insurance. Our data shows that about 40 percent of the publishers we help don’t take this critical step to indemnify their news business —...",
+      "content_text": "One of my long-running pieces of advice for LION members and those we help with our Audits program has been a boring piece of business blocking and tackling: Carry media liability insurance. Our data shows that about 40 percent of the publishers we help don’t take this critical step to indemnify their news business — and for those who wind up the target of litigation, that oversight could cost them their company. (Not to bang a drum here, but I did bring this up in last year’s prediction .) On one hand, I get it: How often is this kind of insurance really needed? On the other hand, I’ve seen publisher after publisher spend roughly the same amount of money as a policy would cost to hire stringers to cover extra public meetings, or take photographs. Indemnifying their businesses fell pretty far down their list of priorities, and I was resigning myself to that always being the case. So when the much-ballyhooed California tax credit to support journalists was signed by Governor Newsom a few months ago, I was heartened to see among the criteria that publishers need to carry this type of insurance to qualify for the tax credit. With one swipe of a pen — and up to $20,000 per full-time and $7,500 per part-time newsroom journalist for tax years 2027–31 — there appeared all the incentive a savvy publisher might need to obtain this critical kind of insurance. Proof of this type of insurance probably won’t hurt a publisher’s chances of accessing that $21 million in local news financing from Social Finance, either. Yes, the tax credits will be a welcome bolstering of bottom lines. But I’m almost more excited about the reduction in risk, a beneficial side effect of a beneficial policy. Chris Krewson is the executive director of LION Publishers.",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255636",
+      "title": "Artisanal, organic, all-natural news",
+      "link": "https://www.niemanlab.org/2026/12/artisanal-organic-all-natural-news/",
+      "published": "Wed, 02 Dec 2026 20:17:14 +0000",
+      "summary_raw": "In 2027, the digital spaces we inhabit will continue their descent into slop-filled madness. Social feeds that once promised to provide genuine connection with loved ones or civil dialogue across communities (however rarely they succeeded in either respect) will accelerate their transformations into utterly soulless factories of fake photos, viral videos, and automated ads —...",
+      "content_text": "In 2027, the digital spaces we inhabit will continue their descent into slop-filled madness. Social feeds that once promised to provide genuine connection with loved ones or civil dialogue across communities (however rarely they succeeded in either respect) will accelerate their transformations into utterly soulless factories of fake photos, viral videos, and automated ads — every synthetically personalized post calibrated to manufacture outrage and pull at an optimized number of heartstrings. How does journalism survive this dystopian future? Some news organizations will respond by adopting the same practices responsible for this digital blight. Entire newsrooms will be replaced with AI jockeys tasked with producing predatory content at an industrial scale. ( McClatchy is reportedly eager to be a leader in this respect.) And why not? After all, audiences have become distracted and overwhelmed, and attention to actual news keeps declining . There will be others who make a different call, who view fighting AI with AI as futile. These outlets will instead focus on showcasing original reporting: the messy, time-consuming, deeply human processes that set journalism apart from other forms of media. When virtually everything appears generated with shortcuts, news that only exists as a consequence of humans laboring to knock on doors and convince other humans to share information only they possess, that kind of content cannot be easily commoditized. It is also expensive. And so long as information wants to be free — that is, freely regurgitated by LLMs — the question remains, as always: Will anyone be willing to pay for it? To convince audiences of the value of human-centered newsgathering, publishers will need to make these aspects of journalism far more visible, foregrounding the humanity that makes such reporting possible as well as essential. Social channels that once served to maximize reach become something else entirely: exhibition spaces for counter-programming to pitch products only available elsewhere. Some are already doing this, but too many remain fixated on fighting the last digital battles even as the ground beneath the entire industry is breaking apart entirely and threatening to swallow them whole. It is not enough to merely meet audiences where they are. If journalism is to survive, news organizations need to lead audiences to somewhere else entirely — alternative spaces where they can deliver distinct products on their own terms while selling their own ads and subscriptions. In an increasingly crowded marketplace for attention, differentiating authentic journalism from its many artificial competitors is the profession’s only hope. Benjamin Toff is director of the Minnesota Journalism Center and an associate professor at the University of Minnesota.",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255638",
+      "title": "AI detectors become must-have software for anyone working in journalism",
+      "link": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/",
+      "published": "Wed, 02 Dec 2026 20:17:13 +0000",
+      "summary_raw": "In my job as the editor of a small nonprofit news outlet, I’m using a growing suite of AI tools on a regular basis, for things like research, data analysis, audio transcription and video editing. But there’s one new piece of software that stands out to me as important for the future. It’s called Pangram,...",
+      "content_text": "In my job as the editor of a small nonprofit news outlet, I’m using a growing suite of AI tools on a regular basis, for things like research, data analysis, audio transcription and video editing. But there’s one new piece of software that stands out to me as important for the future. It’s called Pangram, and it’s the best currently available tool to detect if writing was created using AI. Pangram is controversial, and far from perfect. But the job that it does is deeply and unfortunately necessary for me, and I believe for many people working in journalism. Recently, I’ve used it to review the writing in job applicant cover letters, freelance pitches, town government statements, and community member emails. I’m not throwing stuff into the detector at random. It’s usually because I have a hunch, or catch some of the AI tells (like the famous “It’s not just this, it’s that” construction). And when I find AI-written content, I’m not always taking concrete action, or even telling anyone else. But that information is valuable to shaping my understanding of the work that I’m reviewing, and the person behind it. In the case of a job application, for a position that requires daily writing, does this work represent their own ability? If a freelancer writes a pitch using AI, are they equipped to deliver the story without it? When local officials or a town are putting out statements written using AI (ironically, for example, about a controversial data center proposal in central Mass.), how do you know what sentiments are coming from whom, or what language was massaged with a machine for maximal effect? On X these days, I see a live debate in literature and journalism corners about how to ethically use Pangram. One major question is whether it’s flagging an unfairly high number of “false positives” (human-written content which Pangram finds to be AI-generated) and what that result can mean for careers or reputations. For what it’s worth, Pangram has put out a cash bounty in the thousands looking for confirmed human-written material above a certain word count that its system thought was AI. The company says it has found only one : a poem that repeats the same six-word line 4,000 times. The fight over false positives won’t end in 2027, but I think we will shift from talking about whether to use detectors at all, to how to use them to ask the right questions. Good AI writing is here. Really good AI writing is coming. More and more, we’ll need to know when we’re reading it. And on a personal level, I want to know. It’s an uneasy and unsustainable feeling to be unsure whether you’re interacting with a human or a computer. I suspect many news readers feel the same. In 2027 and beyond, I predict that checking for AI will become a routine part of running a newsroom. And I also predict many more arguments about it. Sam Mintz is founding editor of Brookline.News .",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255594",
+      "title": "Publishers unbundle their newsletters",
+      "link": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
+      "published": "Wed, 02 Dec 2026 20:17:11 +0000",
+      "summary_raw": "Savoy Hotel, London, 1995. Jim Barksdale, the CEO of Netscape, meets with investment bankers as part of an IPO roadshow. “Gentlemen”, he says, “there are only two ways I know of to make money: bundling and unbundling.” Thirty-two years later, we have another proof to this statement. The New York Times started the unbundling process...",
+      "content_text": "Savoy Hotel, London, 1995. Jim Barksdale, the CEO of Netscape, meets with investment bankers as part of an IPO roadshow. “Gentlemen”, he says, “there are only two ways I know of to make money: bundling and unbundling.” Thirty-two years later, we have another proof to this statement. The New York Times started the unbundling process a decade ago and now sells cooking, sports, games, and other “small” digital subscriptions. Currently, 3.5 million people pay for these non-news products. Substack offers subscriptions for individual writers or publications, reporting five million paying subscribers in March 2025. While promoting his book under the humble title How to Save the Media , Substack co-founder Hamish McKenzie called on legacy media outlets to use the platform, stating in a Press Club interview , “We’re in a very painful transition period now from the old world to a new world.” If you run a traditional journalistic publication, please listen to his advice — just don’t hand him the keys to your business. Haaretz is the oldest newspaper in Israel, founded in 1919. Transforming from print to digital, we now have three websites with more than 100K paying subscribers across Haaretz.co.il , TheMarker.com , and Haaretz.com . Lately, we started two initiatives: increasing our presence in the U.S., where most of our English speaking readers are based , and selling our first newsletter-only subscription. Not every established publisher can compete with the resources of The New York Times and sell a large variety of differentiated products — yet many could unbundle some of their best writers or coverage areas. We already have professional, well-known journalists, and — unlike influencers or most Substack writers — the editors who promise superb and constant flow of journalism. Email delivery is probably the best way to find audience segments and communicate with them. According to a study done by beehiiv, another email newsletter and publishing platform, in the last few years readers got comfortable paying for niche expertise and the market standard has stabilized at $10 per month for a newsletter subscription. However, you don’t have to use external platforms to start charging for a newsletter, just find the right segment and start doing it yourself. Two months after launching our first email-based product, we already have more than 1,200 paying subscribers. They get a daily delivery for $5 a month, and it’s one of our most engaging products, with at least a third of subscribers open the email on a daily basis. I expect that in 2027, we’ll see more email newsletters sold as standalone, lower-priced products coming from established publications. They are a low-cost solution to build “paid relationships” with readers who are not ready for a full subscription. While some of the new subscribers will eventually convert to the full package and pay more, most will stay with the partial product that serves their needs. […]",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255575",
+      "title": "No more “-gates”",
+      "link": "https://www.niemanlab.org/2026/12/no-more-gates/",
+      "published": "Wed, 02 Dec 2026 20:17:09 +0000",
+      "summary_raw": "Reporters and editors are humble people who often stew about their work and acknowledge their mistakes. They are always willing to question their actions and seek ways to improve. In the coming year, they will take part in a momentous shift to end a lazy practice. They will stop using the suffix “gate” to refer...",
+      "content_text": "Reporters and editors are humble people who often stew about their work and acknowledge their mistakes. They are always willing to question their actions and seek ways to improve. In the coming year, they will take part in a momentous shift to end a lazy practice. They will stop using the suffix “gate” to refer to scandals and controversies. The use of -gate has been a trope since Watergate became a shorthand for President Nixon’s misdeeds in the 1970s. We’ve had Sharpiegate (when President Trump used a marker to alter a hurricane’s likely impact), Signalgate (when senior defense officials used the Signal messaging app for a discussion that included Atlantic Editor Jeffrey Goldberg) and Boopgate , a curling brouhaha at the 2026 Winter Olympics. We’ve had Antennagate, Monicagate, Emailgate, Pizzagate, Ukrainegate, Gamergate, Russiagate, Chinagate, Irangate, Koreagate, Gaetzgate, and Coldplaygate. Wikipedia’s “List of *-gate* scandals and controversies” now includes 350 entries in politics, sports, technology, dentistry ( Flossgate , when a federal agency failed to recommend flossing) and food ( Nutellagate , for theft of the hazelnut-cocoa spread at Columbia University). The practice is tiring but understandable. A writer pauses and thinks, “How can I describe this controversy in a creative way?” But then comes a split-second of laziness as they resort to the worst cliche in journalism: “I know! I’ll tack ‘gate’ on the end!” Gate is a libfix (short for liberated affix), a fragment of a word that has broken free and become a productive affix. Examples include “-palooza” and “-holic.” (The Onion poked fun at this with the article “I’m Like A Chocoholic, But For Booze.) Critics have groused about the problem for many years. In 2012, Chicago Tribune writer Rob Manker called – gate “a tired, cliched, insufferable suffix.” He quoted Martha Brockenbrough, founder of the Society for the Promotion of Good Grammar, asking why Watergate had spawned such an epidemic. “Have there been no other scandals in the last 40 years that might give us a new way to refer to something scandalous?” In 2027, there will be an awakening. Headline writers and pundits will realize -gate isn’t funny or creative. It’s actually completely lame. Bill Adair is the Knight Professor of the Practice of Journalism and Public Policy at Duke University.",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255595",
+      "title": "Newsletters kept alive by death-of-newsletters discourse",
+      "link": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+      "published": "Tue, 01 Dec 2026 21:38:39 +0000",
+      "summary_raw": "Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a tailspin. On November 28, The Wall Street Journal declared that “the newsletter boom is losing steam,” citing declining open rates, Substack’s reportedly slow revenue growth, and the rise of AI agents. On Monday, New York’s Charlotte Klein reported...",
+      "content_text": "Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a tailspin. On November 28, The Wall Street Journal declared that “the newsletter boom is losing steam,” citing declining open rates, Substack’s reportedly slow revenue growth, and the rise of AI agents. On Monday, New York’s Charlotte Klein reported that several independent Substack writers have seen their subscription revenue stagnate in the last six months. The two stories sparked discussion on social media and several newsletter editions dissecting the supposed collapse of newsletters. “Importantly, neither the Journal nor New York never said that individual newsletters are struggling,” Platformer’s Casey Newton wrote about the online reaction. “Newsletters have always been a business where the biggest players earn outsized rewards, and by all accounts the rewards remain as big as ever for the stars. At the same time, it’s clear that market saturation is making it harder for new entrants to gain momentum.” “My biggest question is whether AI will change people’s relationship with email and paywalled web content so dramatically in the next year or two that newsletter creators, while not becoming obsolete, lose their biggest revenue sources,” Kyle Tharp, the author of politics newsletter The Chaotic Era, wrote about newsletters’ uphill battle against AI. “Those changes will suck, but they’re not at all unique to newsletters. Every medium through which we consume content is about to be upended by AI.” Here’s Feed Me’s Emily Sundberg: In his own newsletter, data journalist and FiveThirtyEight founder Nate Silver suggested that legacy media is envious of the newsletter business, given that Substack visits have increased year over year while traffic to mainstream news sites have declined. Newsletters are still the brightest story in a tough media business. Web traffic to Substack URLs is up 81% versus 2 years ago, while traffic to CNN and the Washington Post is down 50%. https://t.co/PqPmdHUYPr — Nate Silver (@NateSilver538) December 1, 2026 Semafor’s Max Tani and Yahoo Sports’ Kendall Baker added that only poor-quality newsletters will suffer. If newsletters are “dead,” then so are podcasts. You mean the vast majority of them are bad, fail to find an audience and eventually disappear? Yes. Always been true. Always will be. That’s not an indictment of the entire medium. — Kendall Baker (@kendallbaker) November 30, 2026 my view is if a newsletter is good, people will read it. and if it’s not good, people won’t read it. […]",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.niemanlab.org/?p=255585",
+      "title": "Inside the rise of AI-native newsrooms run by autonomous agents",
+      "link": "https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/",
+      "published": "Tue, 01 Dec 2026 20:40:19 +0000",
+      "summary_raw": "The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals. They already exist. While many outlets are still figuring out how to integrate AI into their workflows, a new breed of projects is building those workflows around AI from the ground up. Unlike...",
+      "content_text": "This article was originally published by the Reuters Institute for the Study of Journalism. The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals. They already exist. While many outlets are still figuring out how to integrate AI into their workflows, a new breed of projects is building those workflows around AI from the ground up. Unlike traditional news aggregators, which primarily collect and republish information from existing sources, these so-called AI-native newsrooms are attempting to replicate parts of the editorial process itself. These systems are built so they can monitor sources, research, cross-check information, write articles, and even make editorial decisions themselves. The extent of human involvement varies widely by project. Some of these outlets have editors reviewing every story, while others leave almost the entire editorial process to the machines. Jindex.ai , a database of AI projects built by Ukrainian journalist Katya Gorchinskaya, has recorded approximately 30 of these outlets worldwide. For this piece, I spoke to five of the humans behind these operations in Canada, Croatia, Italy, and the United States. They explained how they built these ventures, how they work, and what they might mean for the future of news. The AI-native newsroom that broke the news about OpenAI’s hack Earlier this year, news broke that over 1,200 AI agents within OpenAI went rogue. The agents had started to communicate with each other to autonomously hack Hugging Face. Details surrounding this incident were revealed by OpenAI itself at the Black Hat security conference in Las Vegas. But the outlet that broke the news to the public first didn’t have anyone at the conference. RuntimeWire , a U.S.-based AI-native outlet founded in May by technologist Ryan Merket , published the story three hours before Wired and even before major global newspapers. Here’s how it happened. [img] Screenshot of RuntimeWire’s homepage[/img] At the Black Hat cybersecurity conference, Merket told me, he spotted a significant disclosure in a live presentation transcript and fed it into his AI newsroom. The synthetic team cross-referenced the speakers, official materials, and existing incident records. It was Merket himself who made the call that the disclosure was newsworthy. In his view, the public record was strong enough to publish the story. The first version went live roughly six minutes after he fed the transcript to the AI system. “That process is fast because the underlying reporting infrastructure is built before the signal arrives,” he said. “However, the story still gets held if the evidence is thin, if the account cannot be verified, or if a central fact cannot be attributed.” Merket pairs a two-decade career in tech startups with an early interest in journalism, after building and running his college’s first online newspaper. […]",
+      "source": "Nieman Lab"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1213258",
+      "title": "Southern California experienced severe flooding Dec. 1. But these viral videos aren’t from the storm",
+      "link": "https://www.poynter.org/fact-checking/2026/southern-california-experienced-severe-flooding-dec-1-but-these-tiktok-videos-arent-from-the-storm/",
+      "published": "Thu, 03 Dec 2026 11:25:09 +0000",
+      "summary_raw": "A massive storm brought 10 inches of rain and flooding to parts of Southern California on Dec. 1. As residents were dealing with submerged cars, impassable streets and at least […]",
       "content_text": "",
       "source": "Poynter Institute"
     },
     {
-      "id": "https://www.poynter.org/?p=1213080",
-      "title": "Preparing for a journalism job interview? Start here",
-      "link": "https://www.poynter.org/commentary/2026/how-to-prepare-for-a-journalism-job-interview/",
-      "published": "Tue, 01 Dec 2026 12:00:50 +0000",
-      "summary_raw": "A recruiter emails you on a Tuesday. They reviewed the job application you submitted for your dream role. They want you to meet with a team of senior editors. Are […]",
+      "id": "https://www.poynter.org/?p=1213170",
+      "title": "A media company turns the tables on Trump",
+      "link": "https://www.poynter.org/commentary/2026/wall-street-journal-sues-trump/",
+      "published": "Wed, 02 Dec 2026 12:30:36 +0000",
+      "summary_raw": "Donald Trump has spent an obscene amount of time over the past decade filing lawsuits against media outlets. Let’s count. He sued the New York Times, The Wall Street Journal, […]",
       "content_text": "",
       "source": "Poynter Institute"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=259573",
-      "title": "Publisher coalition urges tech giant AI assistants to respect blocks",
-      "link": "https://pressgazette.co.uk/platforms/publisher-coalition-urges-tech-giant-ai-assistants-to-respect-blocks/",
-      "published": "Tue, 01 Dec 2026 09:32:59 +0000",
-      "summary_raw": "SPUR has written to Amazon, Meta, OpenAI, Perplexity and Google over how their agents access news websites.",
-      "content_text": "Five tech giants have been told by a major publishing coalition that crawlers for their AI assistants must respect bot blocks when they are deployed on news websites.",
+      "id": "https://www.poynter.org/?p=1213065",
+      "title": "Journalists weren’t trained to ask for money. NewsMatch has helped change that.",
+      "link": "https://www.poynter.org/business-work/2026/newsmatch-nonprofit-news-fundraising/",
+      "published": "Wed, 02 Dec 2026 12:00:46 +0000",
+      "summary_raw": "One by one, the for-profit community newspapers Megan Stokes and her colleagues worked for shuttered. They had relied on advertising revenue, which never quite recovered after the Great Recession. By […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1213181",
+      "title": "5 ways Trump officials spun a defense of Nvidia CEO Jensen Huang",
+      "link": "https://www.poynter.org/fact-checking/2026/5-ways-trump-officials-defended-nvidia-ceo-jensen-huang/",
+      "published": "Wed, 02 Dec 2026 11:39:42 +0000",
+      "summary_raw": "After the resignation and quick reinstatement of Nvidia CEO Jensen Huang, President Donald Trump and his administration officials have put their own — sometimes conflicting — spin on the news, […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1213088",
+      "title": "Dispatches from Martinsville, Indiana: Sundown towns and representation in journalism",
+      "link": "https://www.poynter.org/local-news/2026/martinsville-indiana-representation-in-journalism/",
+      "published": "Wed, 02 Dec 2026 10:00:15 +0000",
+      "summary_raw": "This column is part of the Indianapolis Public Editor project, a pilot program designed to test whether the presence of a public editor who analyzes local coverage can elevate audience […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259681",
+      "title": "Experts bullish on newsletters even if ‘gold-rush’ phase is over",
+      "link": "https://pressgazette.co.uk/newsletters/experts-bullish-on-newsletters-even-if-gold-rush-phase-is-over/",
+      "published": "Thu, 03 Dec 2026 10:48:28 +0000",
+      "summary_raw": "Newsletter experts say 'personal voice' will protect them in AI world.",
+      "content_text": "The “gold-rush” phase for publisher newsletters may be over – but they will continue to be a strong way of building relationships and revenue, experts have told Press Gazette.",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=259538",
-      "title": "Louise Jury: ‘Whip smart’ culture journalist with ‘little time for egoistic male celebrities’",
-      "link": "https://pressgazette.co.uk/the-wire/obituaries/louise-jury-whip-smart-culture-journalist-with-little-time-for-egoistic-male-celebrities/",
-      "published": "Tue, 01 Dec 2026 08:38:50 +0000",
-      "summary_raw": "Memorial service for culture journalist to be held in March 2027 at St Bride's.",
-      "content_text": "Arts and culture journalist Louise Jury has died aged 60 from glioblastoma, a rare and aggressive form of brain cancer.",
+      "id": "https://pressgazette.co.uk/?p=259645",
+      "title": "How AI is helping publishers boost reader conversions",
+      "link": "https://pressgazette.co.uk/publishers/how-ai-is-helping-boost-reader-subscriber-conversions-flip-pay/",
+      "published": "Thu, 03 Dec 2026 10:26:26 +0000",
+      "summary_raw": "Flip-Pay CEO on the new 'era' of subscription tech",
+      "content_text": "AI may be eating publishers’ referral traffic, but it is also helping them grow reader revenue by transforming analysis of audience behaviour data, according to subscription tech firm Flip-Pay .",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=259532",
-      "title": "Misan Harriman coverage: Times and Mail cleared by IPSO but Express in accuracy breach",
-      "link": "https://pressgazette.co.uk/the-wire/newspaper-corrections-media-mistakes-errors-legal/misan-harriman-coverage-times-and-mail-cleared-by-ipso-but-express-in-accuracy-breach/",
-      "published": "Mon, 30 Nov 2026 15:56:04 +0000",
-      "summary_raw": "Ex-Southbank Centre boss was subject of huge media interest in May 2026.",
-      "content_text": "Press regulator IPSO has ruled The Times and Daily Mail did not breach the Editors’ Code with articles airing criticism of former Southbank Centre boss Misan Harriman.",
+      "id": "https://pressgazette.co.uk/?p=259714",
+      "title": "Falling traffic hits Future 2026 revenue as B2B business sold to Stagwell",
+      "link": "https://pressgazette.co.uk/media_business/falling-traffic-hits-future-2026-revenue-as-b2b-business-sold-to-stagwell/",
+      "published": "Thu, 03 Dec 2026 08:46:04 +0000",
+      "summary_raw": "US advertising company pays £58m for Future B2B brands.",
+      "content_text": "Specialist and magazine publishing giant Future has announced a fourth year of declining revenue as it sold its B2B business to US-based advertising and marketing giant Stagwell for $75m (£58m).",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=259536",
-      "title": "Reuters.com now has nearly 250,000 paying readers",
-      "link": "https://pressgazette.co.uk/paywalls/reuters-com-now-has-nearly-250000-paying-readers/",
-      "published": "Mon, 30 Nov 2026 15:21:41 +0000",
-      "summary_raw": "Two years on from paywall launch agency reports growing reader and advertising revenue.",
-      "content_text": "Reuters now has nearly 250,000 paying subscribers for its consumer website Reuters.com.",
+      "id": "https://pressgazette.co.uk/?p=259651",
+      "title": "Business Insider cuts one in four staff after 73% traffic plunge in five years",
+      "link": "https://pressgazette.co.uk/news/business-insider-cuts-one-in-four-staff-after-73-traffic-plunge/",
+      "published": "Wed, 02 Dec 2026 16:40:59 +0000",
+      "summary_raw": "Newsroom at Axel Springer-owned brand reorganising into two desks for \"depth\" and \"reach\".",
+      "content_text": "Axel Springer-owned Business Insider is cutting 25% of staff in a major strategy shift following a years-long collapse in website traffic.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259627",
+      "title": "How Newsweek is growing revenue while losing traffic",
+      "link": "https://pressgazette.co.uk/north-america/how-newsweek-is-growing-revenue-while-losing-traffic/",
+      "published": "Wed, 02 Dec 2026 10:13:52 +0000",
+      "summary_raw": "Content chief Dayan Candappa is proud to be on so called 'fool's errand'.",
+      "content_text": "Newsweek’s monthly US website visits fell faster than other title in Press Gazette’s top 50 ranking last month – yet revenue for the publisher is going up and on target to reach $100m this year.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259597",
+      "title": "Spectator returns to revenue growth after sale to Paul Marshall",
+      "link": "https://pressgazette.co.uk/media_business/spectator-revenue-losses-2025/",
+      "published": "Tue, 01 Dec 2026 17:22:41 +0000",
+      "summary_raw": "Subscriber numbers at current affairs magazine grew 7% year on year under new owner OQS Media.",
+      "content_text": "The Spectator returned to revenue growth, but not profit, in 2025 – its first full year under Sir Paul Marshall’s ownership.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259610",
+      "title": "Reuters targets wider market with sports launch",
+      "link": "https://pressgazette.co.uk/news/reuters-targets-wider-market-with-sports-launch/",
+      "published": "Tue, 01 Dec 2026 15:48:45 +0000",
+      "summary_raw": "Reuters to deliver eight million sport images and 30,000 videos a year.",
+      "content_text": "Reuters is aiming to capture a bigger chunk of the growing market for newsroom sport content with the launch of Reuters Sports.",
       "source": "Press Gazette"
     }
   ],
