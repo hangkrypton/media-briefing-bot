@@ -1,62 +1,60 @@
 {
-  "ai": [
-    {
-      "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "summary_raw": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/index/expanding-ai-access-california-government",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "summary_raw": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "summary_raw": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "published": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    }
-  ],
-  "tools": [
-    {
-      "id": "https://wondertools.substack.com/p/simplify-your-tools",
-      "title": "✨ Simplify Your Tools",
-      "link": "https://wondertools.substack.com/p/simplify-your-tools",
-      "published": "Sat, 05 Dec 2026 17:53:37 GMT",
-      "summary_raw": "I’ve tried plenty of fancy apps. Here’s what I actually use to track tasks, save notes, and set up docs, plus a few excellent alternatives worth trying.",
-      "content_text": "Tools don’t have to be complicated or costly. My favorite apps for keeping track of tasks, notes, and documents are free and easy to use. I’ve written lately about how I’m using agents , cool new tools for visuals , and how to connect your apps to AI . But I keep going back to basics. The simplest stuff is sometimes the most useful. Share Subscribe now The Simplest To-Do Apps ☑️ The apps I prefer make two things easy: adding tasks and checking them off. I’ve explored lots of fancy to-do apps, 1 but I’ve returned to the most ordinary: Apple Reminders I used to keep one long list, but it got too long. So I split it into “This Week\" and “Someday.” Then I set up other context-specific lists: people to email, groceries to pick up, ideas to mull, books to read. Apple’s Reminders is simple, reliable, and What I like Tasks sync between my devices. I can tell Siri to remind me to do something, and it goes straight onto my “This Week” list. I can mark tasks by location to get a reminder to pick up chia seeds when I pass by Trader Joe’s. Pricing: Free with any iPhone, iPad, or Mac. Google Tasks Apple Reminders works only on Apple devices, so Google’s offering is a solid vanilla alternative. And given that Microsoft is retiring its To Do app in June 2027, Google Tasks is worth considering if you use Windows. I like how Google Tasks is integrated into the sidebar on Google Calendar, Docs, Gmail, and other apps. When you add a date to a task, you can see it on your GCal, which is helpful. Tasks works well with Google’s voice assistant. Pricing: Free on Android, iOS, or the web. Todoist I switched to this more powerful task manager recently because I can add tasks to it more quickly and flexibly, and it lets me organize my to-dos and projects with Claude and ChatGPT. With the Ramble feature I press a button and list whatever’s on my mind. Todoist creates discrete tasks with relevant deadlines and context. After scrawling stuff to do on Post-its or paper, I take a photo. The app digitizes and organizes the list surprisingly well. Todoist integrates well with AI tools. I can ask Claude, ChatGPT, or my AI agents to update a specific Todoist list. Or to schedule a Todoist errand on my calendar. Pricing: Free for basic use, with 10 AI capture sessions a month across voice and photo capture. Pro is $60/year with advanced features. Sponsored Message Find a great book to read Shortform helps me figure out what to read next. If you’re looking for something hopeful to read this winter, check out Shortform’s summary and analysis of Hans Rosling’s Factfulness, a surprisingly optimistic view of the world. I also appreciate the app’s Collections, like the Leadership Rocketship , which has summaries and analysis for five top books about leadership. And the Secrets of Successful Companies section gives you a fast way to catch up with 13 useful business books. Guides are written and edited by humans. […]",
-      "source": "Wonder Tools (Substack)"
-    }
-  ],
+  "ai": [],
+  "tools": [],
   "market": [
     {
-      "id": "https://www.poynter.org/?p=1213406",
-      "title": "Labor Department proposes changes to job advertising requirements, endangering newspaper ad revenue",
-      "link": "https://www.poynter.org/business-work/2026/labor-department-proposes-changes-to-job-advertising-requirements-endangering-newspaper-ad-revenue/",
-      "published": "Fri, 04 Dec 2026 15:03:23 +0000",
-      "summary_raw": "The Department of Labor last month proposed changes to federal advertising requirements for jobs held by foreign workers, threatening a revenue source for newspapers across the country. Currently, American employers […]",
+      "id": "https://wan-ifra.org/?p=124617",
+      "title": "Are newsletters really dying, or are publishers just looking at the wrong metrics?",
+      "link": "https://wan-ifra.org/2026/12/are-newsletters-really-dying-or-are-publishers-just-looking-at-the-wrong-metrics/",
+      "published": "Mon, 07 Dec 2026 09:59:16 +0000",
+      "summary_raw": "Despite recent warnings that AI agents are hastening newsletters’ demise, email remains one of the few channels publishers can influence to build direct, high-value relationships in 2027.",
+      "content_text": "Back in 2020, the Reuters Institute for the Study of Journalism named it the “Year of Newsletters. ” Writers left traditional newsrooms and moved to platforms such as Substack and Ghost, while news publishers doubled down on email to build direct audience relationships. This resulted in an increase in paid subscriptions and generated new revenue streams for both parties. Fast forward to late 2026, and the narrative has shifted. A recent Wall Street Journal article about newsletters (non-subscribers can see TechCrunch’s related article here ) highlighted new pressure points on newsletter revenue growth. The main issues raised were a slowing of revenue growth on dedicated platforms, an increase in AI agents filtering and summarising emails, and a fall in both open and click-through rates. But these arguments only tell half the story. A newsletter’s success, and subsequently, its survival, doesn’t depend entirely on the platform it’s published on or vanity metrics. Sarah Ebner leads a newsletter workshop during WAN-IFRA’s Digital Media Europe conference in London in October. © photograph by David Sandison, www.dsandison.com As Sarah Ebner, media consultant and former director of editorial growth and engagement at the Financial Times , told WAN-IFRA, “AI agents may change how people discover and consume information, but they don’t change the need for trusted voices and distinctive perspectives. Newsletters are about so much more than delivering content to an inbox. They’re a direct relationship with a reader who has chosen to hear from you. Agents can summarise what is said, but they can’t replicate that relationship, so publishers should focus on making it stronger. That’s what the best newsletters have always done.” For news publishers, nurturing this requires redirecting how performance is measured. Rather than relying on open rates, teams need to look closer at conversion metrics, reader engagement and how each newsletter contributes to a diversified reader base. Email remains one of the few channels where publishers truly own the audience relationship, and when aligned with a clear purpose, there’s still a strong future for newsletters to contribute to a publisher’s revenue strategy. ———————————— On 19 January 2027, Sarah Ebner will host the WAN-IFRA training workshop: Measuring newsletter success: What should publishers measure now? – a 75-minute virtual session for publishers looking to boost reader engagement and connect a newsletter’s performance to the product’s specific purpose. Details and registration for the training are available here.",
+      "source": "WAN-IFRA"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1213472",
+      "title": "Chris Cuomo has no interest in telling you what you want to hear",
+      "link": "https://www.poynter.org/commentary/2026/chris-cuomo-ending-siriusxm-morning-show/",
+      "published": "Mon, 07 Dec 2026 12:30:59 +0000",
+      "summary_raw": "The Season Seven finale of “The Poynter Report Podcast” is out today and it’s a spicy one. My guest is NewsNation anchor and former CNN anchor Chris Cuomo — who […]",
       "content_text": "",
       "source": "Poynter Institute"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259796",
+      "title": "Freelance journalist platform’s ‘human layer’ of verification offers bulwark against AI fakes",
+      "link": "https://pressgazette.co.uk/platforms/freelance-journalist-platforms-human-layer-of-verification-offers-bulwark-against-ai-fakes/",
+      "published": "Mon, 07 Dec 2026 12:52:01 +0000",
+      "summary_raw": "Journalist.net expands services with journalism jobs board and global freelance pay rates.",
+      "content_text": "A global tech platform for freelance journalists has become an important bulwark in the battle against AI fakes as it checks and verifies the humanity of those who sign up to its services, while improving industry transparency for freelancers themselves.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259789",
+      "title": "French-owned women’s interest sites deploy AI under house bylines",
+      "link": "https://pressgazette.co.uk/news/french-owned-womens-interest-sites-deploy-ai-under-house-bylines/",
+      "published": "Mon, 07 Dec 2026 10:29:43 +0000",
+      "summary_raw": "Reworld Media has previously published misleading AI-generated content.",
+      "content_text": "Women’s interest news sites published in the UK but owned by French publisher Reworld Media are publishing AI-generated news articles under team bylines.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259781",
+      "title": "News diary 7-13 December: Man City appeal, Putin press conference, Golden Globe nominations",
+      "link": "https://pressgazette.co.uk/news/news-diary-7-13-december-man-city-appeal-putin-press-conference-golden-globe-nominations/",
+      "published": "Mon, 07 Dec 2026 10:05:33 +0000",
+      "summary_raw": "A look ahead at the key events leading the news agenda this week, from the team at Foresight News.",
+      "content_text": "One to watch: Manchester City’s appeal against 114 financial fair play breaches is expected to get underway this week, with a ruling due in January.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=259655",
+      "title": "Journalists report better relations with police, but custody images are sticking point",
+      "link": "https://pressgazette.co.uk/news/journalists-report-better-relations-with-police-but-custody-images-are-sticking-point/",
+      "published": "Mon, 07 Dec 2026 09:33:51 +0000",
+      "summary_raw": "Crime reporters assess progress of new police-media guidelines almost ten months on.",
+      "content_text": "Crime journalists have reported improved police relations almost ten months after new guidelines were introduced, but some forces are still withholding information.",
+      "source": "Press Gazette"
     }
   ],
   "gmail_pending": [
