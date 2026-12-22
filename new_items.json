@@ -1,69 +1,124 @@
 {
-  "ai": [],
+  "ai": [
+    {
+      "id": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "summary_raw": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "summary_raw": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT",
+      "summary_raw": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary_raw": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary_raw": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "content_text": "",
+      "source": "OpenAI Blog"
+    },
+    {
+      "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "Mon, 21 Dec 2026 18:12:39 GMT",
+      "summary_raw": "",
+      "content_text": "",
+      "source": "Hugging Face Blog"
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "Mon, 21 Dec 2026 17:08:49 GMT",
+      "summary_raw": "",
+      "content_text": "",
+      "source": "Hugging Face Blog"
+    }
+  ],
   "tools": [
     {
-      "id": "tag:github.com,2008:ForkEvent/24251829070",
-      "title": "palewire forked palewire/exactextract from isciences/exactextract",
-      "link": "https://github.com/palewire/exactextract",
-      "published": "2026-12-21 04:42:11 -0800",
-      "summary_raw": "palewire forked isciences/exactextract from palewire/exactextract · December 21, 2026 04:42 palewire/exactextract Fast and accurate raster zonal statistics Updated Dec 21",
-      "content_text": "",
-      "source": "GitHub - palewire"
+      "id": "https://www.natesilver.net/p/cooper-college-basketball-predictions",
+      "title": "COOPER college basketball predictions",
+      "link": "https://www.natesilver.net/p/cooper-college-basketball-predictions",
+      "published": "Mon, 21 Dec 2026 20:39:05 GMT",
+      "summary_raw": "Forecasts for every college basketball game, every conference race, NCAA tournament selection and national title odds in the 2026-27 men’s season.",
+      "content_text": "Welcome to the COOPER prediction hub Last week, we launched version 2.0 of our COOPER ratings for men’s college basketball. But that was just the tip of the iceberg. Up next is this page, our predictions hub. What’s displayed here was a lot of work on the backend: we literally simulate the remainder of the college basketball season 25,000 times each morning . But it’s fairly straightforward to describe. In various charts, you’ll find predictions for: Team end-of-season and conference records; Individual games, including Vegas-style spreads and totals ; Conference regular season and tournament championship odds; Selection odds for the NCAA tournament using a very detailed replication of the committee’s selection process; National championship odds, as well as odds of advancing to the Final Four, etc.; Team schedules including results so far and how its COOPER rating has changed. This part of the model is highly detailed, and we suggest checking out the methodology page describing how it works. Everything shown here is based on the Deluxe version of COOPER’s forecas t. We’ll also add a dedicated Bracketology page with even more detail on NCAA tournament seeding and selection soon. Although the chart you see above teases some of the headlines, we have a lot more detail to show you. Here is our season projections summary with projected records including projected postseason games 1 , conference odds and NCAA tournament selection and title odds for all 365 men’s 2 D1 teams. Read more",
+      "source": "Nate Silver"
     }
   ],
   "market": [
     {
-      "id": "https://wan-ifra.org/?p=125075",
-      "title": "How Kompas TV automated its daily ratings report",
-      "link": "https://wan-ifra.org/2026/12/how-kompas-tv-automated-its-daily-ratings-report/",
-      "published": "Mon, 21 Dec 2026 10:17:11 +0000",
-      "summary_raw": "To understand how a TV programme performed, producers need to know exactly what was on air when viewers tuned in or switched away. Indonesia’s Kompas TV uses AI to match broadcast recordings with audience ratings. The team can now cover four channels in the time it used to take to cover one.",
-      "content_text": "Before Kompas TV’s producers could make sense of the ratings, an operator had to establish what had aired and when. That meant reviewing recordings, logging programme names and airtimes, and identifying interruptions such as ad breaks and breaking news. The operator then matched the log to Nielsen ratings in a spreadsheet and sent the report into WhatsApp groups for programming, editorial and management. “One wrong TV programme name or end time flowed into every next step, and nothing could be verified afterwards. The team’s time went to copying, not to planning and analysis,” said Pratiwi Arizona, principal product manager. A four-person team across product, data and growth built Zenith CMS through the WAN-IFRA and OpenAI Futures Lab programme. The project addressed a problem Pratiwi described as common to broadcasters: “Every broadcaster has ratings that don’t know what was on air, and recordings that carry no numbers. Matching the two by hand is a common, hidden cost.” What they built: A minute-by-minute view of TV performance Zenith records and transcribes multiple channels minute by minute. It proposes programme names, airtimes, classifications and summaries, then brings that information together with Nielsen ratings and audience-share data. Minute by Minute (MbM) Programme Staff can compare programmes in the same time slot and see where viewers came from and where they went, with ad breaks and other breaks such as adzan (prayer calling) marked on the timeline. The dashboard’s competitive map can display more than 20 channels side by side. A weekly view lets staff compare a channel’s audience share and rank on the same weekday across different weeks. They can also ask a chatbot questions about the ratings in plain language. Implementation: Analysts check programme labels before dispatch “For day-to-day reports, AI transcribes four channels minute by minute and proposes the labels, an analyst approves, and the report sends itself,” said Pratiwi. The system checks each proposed label against validation rules. An analyst corrects anything flagged or ambiguous and approves the labels before the scheduled WhatsApp report goes out. Programming staff can then use the dashboard to examine the results and decide whether to change the schedule. TV programme estimation The team added an alert after finding that gaps in recordings were easy to miss. “Missing minutes looked like a quiet day, not an error,” she said. “Now they trigger an alert.” Zenith is an internal reporting tool, and Nielsen’s data remains the official source for ratings. The product and data team audits AI quality, IT and engineering oversee system reliability and data security, and programming and editorial staff review outputs and escalate errors. Impact: From one channel to four in 30 minutes At the showcase, Kompas TV said Zenith was in daily use. […]",
+      "id": "https://wan-ifra.org/?p=124996",
+      "title": "How The Times of India keeps 4.5 million newspapers moving every day",
+      "link": "https://wan-ifra.org/2026/12/how-the-times-of-india-keeps-4-5-million-newspapers-moving-every-day/",
+      "published": "Tue, 22 Dec 2026 10:35:45 +0000",
+      "summary_raw": "The Times of India is one of the biggest English-language newspapers in the world. We caught up with TOI’s Technical Director Debarshi Ray to find out how he makes sure the right edition reaches the right reader, at the right location, on time every day.",
+      "content_text": "By Peter Houston This interview was originally published in the WAN-IFRA Print & Distribution Report 2026 . Peter Houston: The Times of India’s parent company BCCL prints and distributes 4.5 million newspapers a day, but, with TOI you also produce several daily City editions. Debarshi Ray : Yes, distribution is the greatest challenge in supporting City editions. They are often printed last because the editorial team tries to incorporate the latest possible news. This leaves a very short window for distribution, particularly because many readers leave for work early. If the newspaper arrives late, some readers may not read that day’s edition. Last-mile delivery is often handled by the same vendor for multiple newspapers. Any delay in reaching the vendor’s depot can affect door-to-door delivery schedules and increase the risk of rejection, particularly for smaller editions. TOI publishes 14 City editions. Do you print them all locally? We don’t necessarily print every edition at the exact location where it is sold. Our network uses a combination of dedicated printing centres and printing arrangements with other publishers or printing centres. It depends on circulation volume, geography, transport time, infrastructure, cost, reliability and the required delivery window. The objective is not to print in every location, but to position production as close to the reader as is commercially and operationally practical. In a world of ‘instant’ e-commerce, how are you addressing last-mile delivery challenges? Unlike e-commerce, which relies on customer-initiated orders and flexible windows, the correct newspaper must reach the right reader before the day begins, seamlessly and without customer intervention. It has to do so despite obstacles such as traffic, weather, absenteeism and high staff turnover. India has a highly cost-competitive shared distribution system for last-mile newspaper delivery. The same delivery network may serve multiple publications, making the model efficient and, in several respects, highly competitive with existing e-commerce distribution models. However, the system also faces challenges related to the availability of delivery personnel, route continuity and timely delivery. How are you dealing with those challenges? Our approach is to strengthen the existing distribution ecosystem through better planning, data and technology. We also work to improve the engagement and retention of delivery personnel through appropriate incentives and regular meetings. The objective is to combine the strengths of the traditional newspaper network – local knowledge, established routes, personal relationships – with modern tools that improve visibility, accountability and responsiveness. What pressures are you seeing on the production side? Yes, managing the cost and availability of imported raw materials, spare parts and services is another challenge. […]",
       "source": "WAN-IFRA"
     },
     {
-      "id": "https://wan-ifra.org/?p=125061",
-      "title": "WAN-IFRA report explores how print and distribution are finding new ways forward",
-      "link": "https://wan-ifra.org/2026/12/wan-ifra-report-explores-how-print-and-distribution-are-finding-new-ways-forward/",
-      "published": "Fri, 18 Dec 2026 10:17:03 +0000",
-      "summary_raw": "The WAN-IFRA Print & Distribution Report brings together global industry data, case studies and perspectives from publishers, printers, distributors and retailers, examining how businesses are adapting to changing print volumes, investment pressures and new routes to readers.",
-      "content_text": "DOWNLOAD REPORT The report examines the changing economics of print and distribution and how businesses across the industry are responding to market pressures and new opportunities. The report brings together insights and contributions from the DistriPress Congress , World Printers Summit , Indian Printers Summit , and World News Media Congress . It covers developments across production, distribution, retail, technology and sustainability, with perspectives from publishers, printers, distributors, retailers and suppliers. While print’s share of publisher revenue continues to decline, it remains a significant source of income. According to World Press Trends data cited in the report, print accounted for 43.6 percent of publisher revenue in 2025, compared with 31 percent from digital and 25.4 percent from other revenue sources. The report also highlights the changing scale of the global print audience. Estimated newspaper and magazine readership stood at 1.4 billion in 2025, down from 2.1 billion in 2017. The figure is forecast to fall further to 1.1 billion by 2030. The report also examines how publishers and printers are rethinking production capacity, investment and the economics of shorter print runs. It looks at the choices between investing in new presses, retrofitting existing equipment and sharing production capacity, as well as the growing role of automation and alternative printing technologies. Distribution is another major focus. The report sheds light on how traditional retail is being complemented by e-commerce and quick-commerce platforms, and how data is helping operators improve stock allocation, replenishment and delivery. One example is Living Media India’s magazine delivery initiative, which has put more than 20,000 copies a month onto quick-commerce platforms across 107 Indian cities, with delivery typically taking 10–15 minutes. The publication also features initiatives recognised through the WAN-IFRA Print and Sustainability Awards , including innovations in print advertising, magazine distribution, product development and collaborative approaches to sustainability. Sarah Lesting , Director, DistriPress and World Printers Forum, said the report was conceived as a publication that celebrates the industry and brings together the different parts of the print and distribution value chain. “Print and distribution have always been closely connected, but the pressures facing the market make those connections increasingly important,” Lesting said. Rather than treating print and distribution differently, the report brings together industry voices and case studies to show how developments in production, retail, sustainability and audience behaviour intersect.",
-      "source": "WAN-IFRA"
-    },
-    {
-      "id": "https://www.poynter.org/?p=1214099",
-      "title": "How TV journalists can build an audience beyond the broadcast",
-      "link": "https://www.poynter.org/reporting-editing/2026/tv-journalists-building-audiences-social-media/",
-      "published": "Mon, 21 Dec 2026 13:00:53 +0000",
-      "summary_raw": "It’s no secret that journalists are now in the audience business. Social media platforms allow them to inform more people, build new communities and make connections beyond a deadline. A […]",
+      "id": "https://www.poynter.org/?p=1214021",
+      "title": "They write about cities they don’t live in. Does it matter?",
+      "link": "https://www.poynter.org/reporting-editing/2026/journalists-covering-cities-where-they-dont-live/",
+      "published": "Tue, 22 Dec 2026 12:00:54 +0000",
+      "summary_raw": "Living in Sussex County, New Jersey, about 60 miles from New York City, means you must drive. Tara Sullivan favors reliable, maneuverable sedans — think the unglamorous offerings from Mazda […]",
       "content_text": "",
       "source": "Poynter Institute"
     },
     {
-      "id": "https://www.poynter.org/?p=1213759",
-      "title": "Spotlight was a triumph of journalism, but the reporting began decades earlier",
-      "link": "https://www.poynter.org/reporting-editing/2026/boston-globe-spotlight-catholic-priest-abuse-investigation-poynter-50/",
-      "published": "Mon, 21 Dec 2026 12:30:16 +0000",
-      "summary_raw": "This article is part of The Poynter 50, a series reflecting on 50 moments and people that shaped journalism over the past half-century — and continue to influence its future. […]",
-      "content_text": "",
-      "source": "Poynter Institute"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=260422",
-      "title": "Reach to focus on ‘refining’ digital subs strategy in 2027 after meeting 75,000 target",
-      "link": "https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target/",
-      "published": "Mon, 21 Dec 2026 10:37:48 +0000",
-      "summary_raw": "Reach to focus on maximising subs revenue after launching premium paywalls on 25 sites in past year.",
-      "content_text": "Reach will focus more on growing revenue than chasing pure digital subscriber numbers in 2027, its head of growth told Press Gazette.",
+      "id": "https://pressgazette.co.uk/?p=260485",
+      "title": "Google says ‘editorial lapse’ led to blog stating ‘far fewer’ clickthroughs because of AI",
+      "link": "https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/",
+      "published": "Tue, 22 Dec 2026 09:48:14 +0000",
+      "summary_raw": "Google Cloud blog post went against tech giant's own guidance on search.",
+      "content_text": "Google has blamed an “editorial lapse” for a now-deleted blog post stating “far fewer people click through to see the source” in AI answer engines and search experiences.",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=260429",
-      "title": "News diary 21 December – 3 January: Harry Potter TV series premieres, Russia-Ukraine ceasefires, Employment Rights Act update",
-      "link": "https://pressgazette.co.uk/news/news-diary-21-december-3-january-harry-potter-tv-series-premieres-russia-ukraine-ceasefires-employment-rights-act-update/",
-      "published": "Mon, 21 Dec 2026 10:17:28 +0000",
-      "summary_raw": "A look ahead at the key events leading the news agenda this festive period, from the team at Foresight News.",
-      "content_text": "Have you picked up your 2027 calendar yet? We’ve highlighted over 600 key events to help you plan your coverage and media strategy for next year. Get your copy here .",
+      "id": "https://pressgazette.co.uk/?p=260446",
+      "title": "Samsung closes default news app and directs users to Google Discover",
+      "link": "https://pressgazette.co.uk/news/samsung-closes-default-news-app-and-directs-users-to-google-discover/",
+      "published": "Mon, 21 Dec 2026 17:49:42 +0000",
+      "summary_raw": "Samsung News lasted under two years in the UK.",
+      "content_text": "The free Samsung News phone app has been discontinued and is now directing users towards Google Discover.",
+      "source": "Press Gazette"
+    },
+    {
+      "id": "https://pressgazette.co.uk/?p=260448",
+      "title": "DC Thomson profit up and revenue flat in year to March 2026",
+      "link": "https://pressgazette.co.uk/media_business/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026/",
+      "published": "Mon, 21 Dec 2026 16:14:31 +0000",
+      "summary_raw": "Scottish publisher's small revenue rise in year to 31 March 2026 attributed to IT services acquisition.",
+      "content_text": "B2B and digital subscriptions were growth areas at Scottish publisher DC Thomson last year.",
       "source": "Press Gazette"
     }
   ],
