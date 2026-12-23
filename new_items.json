@@ -1,124 +1,106 @@
 {
   "ai": [
     {
-      "id": "https://openai.com/index/voyager",
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
-      "summary_raw": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary_raw": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://openai.com/index/gpt-ada-physics",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "summary_raw": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary_raw": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://openai.com/index/next-generation-game-development",
-      "title": "The next generation of game development",
-      "link": "https://openai.com/index/next-generation-game-development",
-      "published": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "summary_raw": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "summary_raw": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "summary_raw": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "summary_raw": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "summary_raw": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "published": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
-    },
-    {
-      "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published": "Mon, 21 Dec 2026 17:08:49 GMT",
-      "summary_raw": "",
-      "content_text": "",
-      "source": "Hugging Face Blog"
+      "source": "Google DeepMind Blog"
     }
   ],
   "tools": [
     {
-      "id": "https://www.natesilver.net/p/cooper-college-basketball-predictions",
-      "title": "COOPER college basketball predictions",
-      "link": "https://www.natesilver.net/p/cooper-college-basketball-predictions",
-      "published": "Mon, 21 Dec 2026 20:39:05 GMT",
-      "summary_raw": "Forecasts for every college basketball game, every conference race, NCAA tournament selection and national title odds in the 2026-27 men’s season.",
-      "content_text": "Welcome to the COOPER prediction hub Last week, we launched version 2.0 of our COOPER ratings for men’s college basketball. But that was just the tip of the iceberg. Up next is this page, our predictions hub. What’s displayed here was a lot of work on the backend: we literally simulate the remainder of the college basketball season 25,000 times each morning . But it’s fairly straightforward to describe. In various charts, you’ll find predictions for: Team end-of-season and conference records; Individual games, including Vegas-style spreads and totals ; Conference regular season and tournament championship odds; Selection odds for the NCAA tournament using a very detailed replication of the committee’s selection process; National championship odds, as well as odds of advancing to the Final Four, etc.; Team schedules including results so far and how its COOPER rating has changed. This part of the model is highly detailed, and we suggest checking out the methodology page describing how it works. Everything shown here is based on the Deluxe version of COOPER’s forecas t. We’ll also add a dedicated Bracketology page with even more detail on NCAA tournament seeding and selection soon. Although the chart you see above teases some of the headlines, we have a lot more detail to show you. Here is our season projections summary with projected records including projected postseason games 1 , conference odds and NCAA tournament selection and title odds for all 365 men’s 2 D1 teams. Read more",
-      "source": "Nate Silver"
+      "id": "tag:github.com,2008:publish_release/24466065277",
+      "title": "chekos released 3.0.0rc1 at chekos/Datawrapper",
+      "link": "https://github.com/chekos/Datawrapper/releases/tag/3.0.0rc1",
+      "published": "2026-12-22 12:07:52 -0800",
+      "summary_raw": "palewire released 3.0.0rc1 of chekos/Datawrapper · December 22, 2026 12:07 chekos / /chekos/Datawrapper 3.0.0rc1 3.0.0 release candidate 1 This is a test build of the next major version (3.0.0, the first major release since 2.1.0). It is on TestPyPI , not the main PyPI, so pip install datawrapper still gives t… Read more",
+      "content_text": "",
+      "source": "GitHub - palewire"
+    },
+    {
+      "id": "https://wondertools.substack.com/p/day-in-my-life",
+      "title": "⏰ A Day in My Life",
+      "link": "https://wondertools.substack.com/p/day-in-my-life",
+      "published": "Wed, 23 Dec 2026 13:06:28 GMT",
+      "summary_raw": "See the apps, AI tools, and gadgets I use as an educator and newsletter writer from 6 a.m. to 11 p.m. for email, meetings, teaching, writing, and family time.",
+      "content_text": "Some of my favorite tech is unglamorous. An app reminds me about emails I’ve neglected. Another shows me two-minute exercises I can do in my office. My rice cooker makes cinnamon oatmeal while I sleep. Here’s how I used an assortment of old and new tools from 6 a.m. to 11 p.m. on a recent weekday of teaching journalism and writing Wonder Tools . I’ve collected all the tools on a companion page. T-Mobile is sponsoring this look at a day in my life. I spend a lot of time moving between home, the subway, and the journalism school . Highlights often happen in between: a text that turns into an idea for a workshop, or a joke shared on a call to my parents as I walk around Bryant Park. Subscribe now 6:00 a.m. | Testing video tools before breakfast. Tools: MacBook Pro , Cardboard , Poko , Hypernatural Hopping out of bed, I grab my 2021 MacBook Pro. My apartment is still quiet, with occasional beeps and sirens from the street below. As I experiment at the kitchen table with AI tools for editing video, including Cardboard, Poko, and Hypernatural, I’m surprised at how quickly AI-enabled software is advancing. I’ll spend a few more weeks testing these before writing about them. 6:50 a.m. | Oatmeal and Spelling Bee. Tools: Zojirushi rice cooker , NYT Spelling Bee I open the Zojirushi rice cooker full of overnight steel-cut oatmeal, fill up my bowl and sprinkle on extra cinnamon. I mix in blueberries, chia seeds and walnuts, then break up a banana and spread on peanut butter. My wife and daughters join me for breakfast and we play Spelling Bee from The New York Times before grabbing our backpacks for school and work. 7:35 a.m. | A school walk without screens. Tools: Google Home Smart Speaker I ask our smart speaker about the weather as my wife and I head out the door. That’s how I know whether to grab an umbrella or put on my scarf and gloves. We walk our younger daughter to school, about a mile away. No tech for the walk, just conversation. 8:00 a.m. | A packed subway ride with Snipd. Tools: Snipd , Readwise , Claude , ChatGPT , Sony WH-1000XM6 headphones I squeeze onto a train on my way to work. I listen to the Time Sensitive podcast with Snipd at 1.5x speed after catching up on two Nieman Lab articles I’ve saved with Readwise. When I finish the episode, I read Claude’s daily scheduled report. Today’s is about newly published pedagogy research. Tomorrow’s will cover underreported emerging tech tools. I recently set up a distinct topic for each weekday. I also get reports from my ChatGPT assistant to compare and contrast. I prefer this personalized feed to doomscrolling. My headphones muffle the ridiculously loud noise so I can listen, read, and think. Subway screeches still get through sometimes. And no headphones can make a train car feel less crowded. 8:30 a.m. | Mapping out the day. […]",
+      "source": "Wonder Tools (Substack)"
     }
   ],
   "market": [
     {
-      "id": "https://wan-ifra.org/?p=124996",
-      "title": "How The Times of India keeps 4.5 million newspapers moving every day",
-      "link": "https://wan-ifra.org/2026/12/how-the-times-of-india-keeps-4-5-million-newspapers-moving-every-day/",
-      "published": "Tue, 22 Dec 2026 10:35:45 +0000",
-      "summary_raw": "The Times of India is one of the biggest English-language newspapers in the world. We caught up with TOI’s Technical Director Debarshi Ray to find out how he makes sure the right edition reaches the right reader, at the right location, on time every day.",
-      "content_text": "By Peter Houston This interview was originally published in the WAN-IFRA Print & Distribution Report 2026 . Peter Houston: The Times of India’s parent company BCCL prints and distributes 4.5 million newspapers a day, but, with TOI you also produce several daily City editions. Debarshi Ray : Yes, distribution is the greatest challenge in supporting City editions. They are often printed last because the editorial team tries to incorporate the latest possible news. This leaves a very short window for distribution, particularly because many readers leave for work early. If the newspaper arrives late, some readers may not read that day’s edition. Last-mile delivery is often handled by the same vendor for multiple newspapers. Any delay in reaching the vendor’s depot can affect door-to-door delivery schedules and increase the risk of rejection, particularly for smaller editions. TOI publishes 14 City editions. Do you print them all locally? We don’t necessarily print every edition at the exact location where it is sold. Our network uses a combination of dedicated printing centres and printing arrangements with other publishers or printing centres. It depends on circulation volume, geography, transport time, infrastructure, cost, reliability and the required delivery window. The objective is not to print in every location, but to position production as close to the reader as is commercially and operationally practical. In a world of ‘instant’ e-commerce, how are you addressing last-mile delivery challenges? Unlike e-commerce, which relies on customer-initiated orders and flexible windows, the correct newspaper must reach the right reader before the day begins, seamlessly and without customer intervention. It has to do so despite obstacles such as traffic, weather, absenteeism and high staff turnover. India has a highly cost-competitive shared distribution system for last-mile newspaper delivery. The same delivery network may serve multiple publications, making the model efficient and, in several respects, highly competitive with existing e-commerce distribution models. However, the system also faces challenges related to the availability of delivery personnel, route continuity and timely delivery. How are you dealing with those challenges? Our approach is to strengthen the existing distribution ecosystem through better planning, data and technology. We also work to improve the engagement and retention of delivery personnel through appropriate incentives and regular meetings. The objective is to combine the strengths of the traditional newspaper network – local knowledge, established routes, personal relationships – with modern tools that improve visibility, accountability and responsiveness. What pressures are you seeing on the production side? Yes, managing the cost and availability of imported raw materials, spare parts and services is another challenge. […]",
-      "source": "WAN-IFRA"
+      "id": "https://www.ire.org/?p=211532",
+      "title": "IRE Voices: Ron Nixon on investigative journalism’s public interest",
+      "link": "https://www.ire.org/2026/12/22/ire-voices-ron-nixon-on-investigative-journalisms-public-interest/",
+      "published": "Tue, 22 Dec 2026 17:26:09 +0000",
+      "summary_raw": "IRE Voices: Ron Nixon on investigative journalism’s public interest By Eily McIlvain \"Once I saw the impact that journalism could have on people's lives and the difference that you could make, it just kept being harder and harder to step away from,\" says Ron Nixon, a longtime IRE member and previous training director, who recently…",
+      "content_text": "IRE Voices: Ron Nixon on investigative journalism’s public interest By Eily McIlvain \"Once I saw the impact that journalism could have on people's lives and the difference that you could make, it just kept being harder and harder to step away from,\" says Ron Nixon, a longtime IRE member and previous training director, who recently did step back from journalism, after a 40-year career that took him from a staff writer at a weekly Black newspaper in Columbia, SC to vice presidency at the Associated Press. Now, as of December 2026, Nixon will return to the field as editor of the Boston Globe's renowned Spotlight investigative team. Nixon didn't intend to become a journalist. At Alabama State University he studied music theory and composition. But in the late 80s, after leaving college, a chance meeting with an editor for a small Black-owned newspaper, South Carolina Black Media Group, led to a job writing music reviews and covering sports. Then, he joined the Marines, served for four years, and upon rejoining the civilian world, landed as an editor and reporter at Southern Exposure Magazine. He remained entrenched in journalism, and has received many of the industry's highest honors for investigative reporting, ethics, leadership, and even television. He is the author of Selling Apartheid: Apartheid South Africa’s Global Propaganda War (2015). As a projects reporter and subsequent Washington correspondent at The New York Times, Nixon covered business and government spending, as well as homeland security. Then during seven years at the AP, Nixon served as the global and international investigations editors respectively, vice president of news, and director of the AP Local Investigative Reporting Program. He is the co-founder of the Ida B. Wells Foundation. Throughout his career, Nixon has investigated, overseen, and supported stories that serve the public and promote accountability for government and leadership globally. For the NYT, his investigation into how American guns ended up in the hands of African wildlife poachers inspired Congressional and federal inquiries into U.S. arms trafficking and manufacturing. Additionally, his reporting on migrant detention along the U.S.-Mexico border helped to spark national attention and investigation into ICE practices and detention conditions. Over the years, he has trained many reporters in investigative techniques, including computer-assisted reporting. Data journalism, as it is now known, was new then and required interested champions who could explain it to their peers; as IRE's training director from 2000 to 2003, Nixon taught journalists across the U.S. and abroad, in countries like Canada, Rwanda, Peru, Brazil, the U.K., Uganda, and more. […]",
+      "source": "IRE (Investigative Reporters & Editors)"
     },
     {
-      "id": "https://www.poynter.org/?p=1214021",
-      "title": "They write about cities they don’t live in. Does it matter?",
-      "link": "https://www.poynter.org/reporting-editing/2026/journalists-covering-cities-where-they-dont-live/",
-      "published": "Tue, 22 Dec 2026 12:00:54 +0000",
-      "summary_raw": "Living in Sussex County, New Jersey, about 60 miles from New York City, means you must drive. Tara Sullivan favors reliable, maneuverable sedans — think the unglamorous offerings from Mazda […]",
+      "id": "https://www.poynter.org/?p=1214116",
+      "title": "Q&A: What the year’s best sports writing reveals about the state of sports journalism",
+      "link": "https://www.poynter.org/reporting-editing/2026/mirin-fader-years-best-sports-writing-anthology/",
+      "published": "Wed, 23 Dec 2026 12:00:39 +0000",
+      "summary_raw": "A profile of a Nigerian adventure motorcyclist determined to break a Guinness world record. A story about the NFL’s “most atypical owner.” Another about high school football teams in Los […]",
       "content_text": "",
       "source": "Poynter Institute"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=260485",
-      "title": "Google says ‘editorial lapse’ led to blog stating ‘far fewer’ clickthroughs because of AI",
-      "link": "https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai/",
-      "published": "Tue, 22 Dec 2026 09:48:14 +0000",
-      "summary_raw": "Google Cloud blog post went against tech giant's own guidance on search.",
-      "content_text": "Google has blamed an “editorial lapse” for a now-deleted blog post stating “far fewer people click through to see the source” in AI answer engines and search experiences.",
+      "id": "https://pressgazette.co.uk/?p=260518",
+      "title": "Michael Finley leaves regional press legacy after death aged 94",
+      "link": "https://pressgazette.co.uk/the-wire/obituaries/michael-finley-leaves-regional-press-legacy-after-death-aged-94/",
+      "published": "Wed, 23 Dec 2026 09:51:53 +0000",
+      "summary_raw": "Finley edited Sheffield Morning Telegraph aged just 32 then moved to Kent Messenger Group.",
+      "content_text": "Michael John Finley, distinguished journalist, newspaper editor and publishing executive, has died peacefully in Sheffield, aged 94.",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=260446",
-      "title": "Samsung closes default news app and directs users to Google Discover",
-      "link": "https://pressgazette.co.uk/news/samsung-closes-default-news-app-and-directs-users-to-google-discover/",
-      "published": "Mon, 21 Dec 2026 17:49:42 +0000",
-      "summary_raw": "Samsung News lasted under two years in the UK.",
-      "content_text": "The free Samsung News phone app has been discontinued and is now directing users towards Google Discover.",
+      "id": "https://pressgazette.co.uk/?p=260408",
+      "title": "Why ad agency Stagwell is becoming a publisher",
+      "link": "https://pressgazette.co.uk/publishers/b2b/why-ad-agency-stagwell-is-becoming-a-publisher/",
+      "published": "Wed, 23 Dec 2026 08:00:00 +0000",
+      "summary_raw": "Stagwell bought Future's B2B publishing titles for £52.5m.",
+      "content_text": "Advertising agency owner Stagwell has explained more of the rationale behind its move into publishing with the acquisition of Future’s B2B titles.",
       "source": "Press Gazette"
     },
     {
-      "id": "https://pressgazette.co.uk/?p=260448",
-      "title": "DC Thomson profit up and revenue flat in year to March 2026",
-      "link": "https://pressgazette.co.uk/media_business/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026/",
-      "published": "Mon, 21 Dec 2026 16:14:31 +0000",
-      "summary_raw": "Scottish publisher's small revenue rise in year to 31 March 2026 attributed to IT services acquisition.",
-      "content_text": "B2B and digital subscriptions were growth areas at Scottish publisher DC Thomson last year.",
+      "id": "https://pressgazette.co.uk/?p=260465",
+      "title": "Salt Lake Tribune retains 90% of subscribers as donors after taking down paywall",
+      "link": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+      "published": "Tue, 22 Dec 2026 16:34:46 +0000",
+      "summary_raw": "The Tribune has more than 32,000 digital members, largely in line with pre-paywall levels.",
+      "content_text": "More than six months after ditching its paywall , The Salt Lake Tribune has retained 90% of its subscribers who continue to pay an average of $80 a year.",
       "source": "Press Gazette"
     }
   ],
