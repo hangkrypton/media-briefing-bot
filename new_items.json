@@ -1,109 +1,36 @@
 {
   "ai": [
     {
-      "id": "https://openai.com/index/chatgpt-financial-services-updates",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "summary_raw": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "id": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary_raw": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "content_text": "",
       "source": "OpenAI Blog"
     },
     {
-      "id": "https://openai.com/index/openai-safety-cases-update",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "summary_raw": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary_raw": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "content_text": "",
       "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "summary_raw": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "published": "Tue, 22 Dec 2026 14:02:46 +0000",
-      "summary_raw": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "content_text": "",
-      "source": "Google DeepMind Blog"
     }
   ],
   "tools": [
     {
-      "id": "tag:github.com,2008:publish_release/24466065277",
-      "title": "chekos released 3.0.0rc1 at chekos/Datawrapper",
-      "link": "https://github.com/chekos/Datawrapper/releases/tag/3.0.0rc1",
-      "published": "2026-12-22 12:07:52 -0800",
-      "summary_raw": "palewire released 3.0.0rc1 of chekos/Datawrapper · December 22, 2026 12:07 chekos / /chekos/Datawrapper 3.0.0rc1 3.0.0 release candidate 1 This is a test build of the next major version (3.0.0, the first major release since 2.1.0). It is on TestPyPI , not the main PyPI, so pip install datawrapper still gives t… Read more",
-      "content_text": "",
-      "source": "GitHub - palewire"
-    },
-    {
-      "id": "https://wondertools.substack.com/p/day-in-my-life",
-      "title": "⏰ A Day in My Life",
-      "link": "https://wondertools.substack.com/p/day-in-my-life",
-      "published": "Wed, 23 Dec 2026 13:06:28 GMT",
-      "summary_raw": "See the apps, AI tools, and gadgets I use as an educator and newsletter writer from 6 a.m. to 11 p.m. for email, meetings, teaching, writing, and family time.",
-      "content_text": "Some of my favorite tech is unglamorous. An app reminds me about emails I’ve neglected. Another shows me two-minute exercises I can do in my office. My rice cooker makes cinnamon oatmeal while I sleep. Here’s how I used an assortment of old and new tools from 6 a.m. to 11 p.m. on a recent weekday of teaching journalism and writing Wonder Tools . I’ve collected all the tools on a companion page. T-Mobile is sponsoring this look at a day in my life. I spend a lot of time moving between home, the subway, and the journalism school . Highlights often happen in between: a text that turns into an idea for a workshop, or a joke shared on a call to my parents as I walk around Bryant Park. Subscribe now 6:00 a.m. | Testing video tools before breakfast. Tools: MacBook Pro , Cardboard , Poko , Hypernatural Hopping out of bed, I grab my 2021 MacBook Pro. My apartment is still quiet, with occasional beeps and sirens from the street below. As I experiment at the kitchen table with AI tools for editing video, including Cardboard, Poko, and Hypernatural, I’m surprised at how quickly AI-enabled software is advancing. I’ll spend a few more weeks testing these before writing about them. 6:50 a.m. | Oatmeal and Spelling Bee. Tools: Zojirushi rice cooker , NYT Spelling Bee I open the Zojirushi rice cooker full of overnight steel-cut oatmeal, fill up my bowl and sprinkle on extra cinnamon. I mix in blueberries, chia seeds and walnuts, then break up a banana and spread on peanut butter. My wife and daughters join me for breakfast and we play Spelling Bee from The New York Times before grabbing our backpacks for school and work. 7:35 a.m. | A school walk without screens. Tools: Google Home Smart Speaker I ask our smart speaker about the weather as my wife and I head out the door. That’s how I know whether to grab an umbrella or put on my scarf and gloves. We walk our younger daughter to school, about a mile away. No tech for the walk, just conversation. 8:00 a.m. | A packed subway ride with Snipd. Tools: Snipd , Readwise , Claude , ChatGPT , Sony WH-1000XM6 headphones I squeeze onto a train on my way to work. I listen to the Time Sensitive podcast with Snipd at 1.5x speed after catching up on two Nieman Lab articles I’ve saved with Readwise. When I finish the episode, I read Claude’s daily scheduled report. Today’s is about newly published pedagogy research. Tomorrow’s will cover underreported emerging tech tools. I recently set up a distinct topic for each weekday. I also get reports from my ChatGPT assistant to compare and contrast. I prefer this personalized feed to doomscrolling. My headphones muffle the ridiculously loud noise so I can listen, read, and think. Subway screeches still get through sometimes. And no headphones can make a train car feel less crowded. 8:30 a.m. | Mapping out the day. […]",
-      "source": "Wonder Tools (Substack)"
+      "id": "https://www.natesilver.net/p/the-18-regions-of-the-united-states",
+      "title": "The 18 regions of the United States",
+      "link": "https://www.natesilver.net/p/the-18-regions-of-the-united-states",
+      "published": "Wed, 23 Dec 2026 21:05:22 GMT",
+      "summary_raw": "America is too diverse and complex to reduce to just a few regions. So let’s get a little crazy.",
+      "content_text": "This probably won’t shock you, but I’m a bit of a geography nerd. It’s not necessarily a core Nate obsession. (My brain is mostly occupied by Silver Bulletin posts that are two days behind schedule and poker hands I misplayed.) But I do vaguely remember finishing in the top five in some sort of middle-school National Geography Bee. And I’ve traveled a lot, especially within the United States. I’m more patriotic than you might think, and an unapologetic fan of the country's nooks and crannies. Plus, I thought it might be fun to give you something to argue about with your family over the holidays. Share In my experience building Silver Bulletin models , I’ve concluded that geography is underrated. Proximity is a pretty robust variable. Other things being equal, what happens in a neighboring state or congressional district or metro area will probably tell you something . FLIPR employs geography to calculate the correlations in vote outcomes between states. A complicated system of continental coefficients is part of the backbone of PELE , our soccer model. According to the Census Bureau , the United States consists of four major regions: the Northeast, the South, the Midwest and the West. But sometimes more precision is warranted. Both San Francisco and Cody, Wyoming, are within the Census Bureau’s West region. Is one likely to be at all informative about the other? Probably not. Spoiler alert: the inspiration for this post is a project we’re working on involving airports and the American aviation system. (We hope to have some fun results to show you early next year. 1 ) Geography matters a lot for air travel, from weather to seasonal passenger patterns. In doing the modeling for this project, it’s been helpful to categorize minor, regional airports 2 into geographic clusters. In building these regional clusters and trying to visualize them, I needed a grid more precise than the Census Bureau regions — but the system we had for FLIPR was a little too driven by politics rather than culture or geography. So how did I end up with 18 regions ? Mostly through trial and error. I’m a big respecter of local geographic customs, from “Minnesota Nice” to New Orleans YOLO. I wanted contiguous regions that felt like natural, coherent units people in each region would be happy enough to describe themselves as belonging to. That said, this exercise was harder than I expected. Certain regions within the U.S. are sometimes regarded as “flyover country.” As a Midwesterner, I wanted to pay particular attention to the parts of the country often neglected by cultural elites — like me nowadays, I suppose — rather than treating them as some undifferentiated mass. Northern Michigan (especially the Upper Peninsula) is pretty different than Ann Arbor or Detroit, for instance. There’s no one factor that drives these classifications. Other things being equal , state boundaries are helpful, and a couple of my proposed regions are coterminous with states. […]",
+      "source": "Nate Silver"
     }
   ],
-  "market": [
-    {
-      "id": "https://www.ire.org/?p=211532",
-      "title": "IRE Voices: Ron Nixon on investigative journalism’s public interest",
-      "link": "https://www.ire.org/2026/12/22/ire-voices-ron-nixon-on-investigative-journalisms-public-interest/",
-      "published": "Tue, 22 Dec 2026 17:26:09 +0000",
-      "summary_raw": "IRE Voices: Ron Nixon on investigative journalism’s public interest By Eily McIlvain \"Once I saw the impact that journalism could have on people's lives and the difference that you could make, it just kept being harder and harder to step away from,\" says Ron Nixon, a longtime IRE member and previous training director, who recently…",
-      "content_text": "IRE Voices: Ron Nixon on investigative journalism’s public interest By Eily McIlvain \"Once I saw the impact that journalism could have on people's lives and the difference that you could make, it just kept being harder and harder to step away from,\" says Ron Nixon, a longtime IRE member and previous training director, who recently did step back from journalism, after a 40-year career that took him from a staff writer at a weekly Black newspaper in Columbia, SC to vice presidency at the Associated Press. Now, as of December 2026, Nixon will return to the field as editor of the Boston Globe's renowned Spotlight investigative team. Nixon didn't intend to become a journalist. At Alabama State University he studied music theory and composition. But in the late 80s, after leaving college, a chance meeting with an editor for a small Black-owned newspaper, South Carolina Black Media Group, led to a job writing music reviews and covering sports. Then, he joined the Marines, served for four years, and upon rejoining the civilian world, landed as an editor and reporter at Southern Exposure Magazine. He remained entrenched in journalism, and has received many of the industry's highest honors for investigative reporting, ethics, leadership, and even television. He is the author of Selling Apartheid: Apartheid South Africa’s Global Propaganda War (2015). As a projects reporter and subsequent Washington correspondent at The New York Times, Nixon covered business and government spending, as well as homeland security. Then during seven years at the AP, Nixon served as the global and international investigations editors respectively, vice president of news, and director of the AP Local Investigative Reporting Program. He is the co-founder of the Ida B. Wells Foundation. Throughout his career, Nixon has investigated, overseen, and supported stories that serve the public and promote accountability for government and leadership globally. For the NYT, his investigation into how American guns ended up in the hands of African wildlife poachers inspired Congressional and federal inquiries into U.S. arms trafficking and manufacturing. Additionally, his reporting on migrant detention along the U.S.-Mexico border helped to spark national attention and investigation into ICE practices and detention conditions. Over the years, he has trained many reporters in investigative techniques, including computer-assisted reporting. Data journalism, as it is now known, was new then and required interested champions who could explain it to their peers; as IRE's training director from 2000 to 2003, Nixon taught journalists across the U.S. and abroad, in countries like Canada, Rwanda, Peru, Brazil, the U.K., Uganda, and more. […]",
-      "source": "IRE (Investigative Reporters & Editors)"
-    },
-    {
-      "id": "https://www.poynter.org/?p=1214116",
-      "title": "Q&A: What the year’s best sports writing reveals about the state of sports journalism",
-      "link": "https://www.poynter.org/reporting-editing/2026/mirin-fader-years-best-sports-writing-anthology/",
-      "published": "Wed, 23 Dec 2026 12:00:39 +0000",
-      "summary_raw": "A profile of a Nigerian adventure motorcyclist determined to break a Guinness world record. A story about the NFL’s “most atypical owner.” Another about high school football teams in Los […]",
-      "content_text": "",
-      "source": "Poynter Institute"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=260518",
-      "title": "Michael Finley leaves regional press legacy after death aged 94",
-      "link": "https://pressgazette.co.uk/the-wire/obituaries/michael-finley-leaves-regional-press-legacy-after-death-aged-94/",
-      "published": "Wed, 23 Dec 2026 09:51:53 +0000",
-      "summary_raw": "Finley edited Sheffield Morning Telegraph aged just 32 then moved to Kent Messenger Group.",
-      "content_text": "Michael John Finley, distinguished journalist, newspaper editor and publishing executive, has died peacefully in Sheffield, aged 94.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=260408",
-      "title": "Why ad agency Stagwell is becoming a publisher",
-      "link": "https://pressgazette.co.uk/publishers/b2b/why-ad-agency-stagwell-is-becoming-a-publisher/",
-      "published": "Wed, 23 Dec 2026 08:00:00 +0000",
-      "summary_raw": "Stagwell bought Future's B2B publishing titles for £52.5m.",
-      "content_text": "Advertising agency owner Stagwell has explained more of the rationale behind its move into publishing with the acquisition of Future’s B2B titles.",
-      "source": "Press Gazette"
-    },
-    {
-      "id": "https://pressgazette.co.uk/?p=260465",
-      "title": "Salt Lake Tribune retains 90% of subscribers as donors after taking down paywall",
-      "link": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
-      "published": "Tue, 22 Dec 2026 16:34:46 +0000",
-      "summary_raw": "The Tribune has more than 32,000 digital members, largely in line with pre-paywall levels.",
-      "content_text": "More than six months after ditching its paywall , The Salt Lake Tribune has retained 90% of its subscribers who continue to pay an average of $80 a year.",
-      "source": "Press Gazette"
-    }
-  ],
+  "market": [],
   "gmail_pending": [
     {
       "name": "FT Strategies (newsletter)",
