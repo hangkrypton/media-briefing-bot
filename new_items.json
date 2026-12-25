@@ -1,35 +1,6 @@
 {
-  "ai": [
-    {
-      "id": "https://openai.com/index/animating-worlds",
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "summary_raw": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    },
-    {
-      "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "summary_raw": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "content_text": "",
-      "source": "OpenAI Blog"
-    }
-  ],
-  "tools": [
-    {
-      "id": "https://www.natesilver.net/p/the-18-regions-of-the-united-states",
-      "title": "The 18 regions of the United States",
-      "link": "https://www.natesilver.net/p/the-18-regions-of-the-united-states",
-      "published": "Wed, 23 Dec 2026 21:05:22 GMT",
-      "summary_raw": "America is too diverse and complex to reduce to just a few regions. So let’s get a little crazy.",
-      "content_text": "This probably won’t shock you, but I’m a bit of a geography nerd. It’s not necessarily a core Nate obsession. (My brain is mostly occupied by Silver Bulletin posts that are two days behind schedule and poker hands I misplayed.) But I do vaguely remember finishing in the top five in some sort of middle-school National Geography Bee. And I’ve traveled a lot, especially within the United States. I’m more patriotic than you might think, and an unapologetic fan of the country's nooks and crannies. Plus, I thought it might be fun to give you something to argue about with your family over the holidays. Share In my experience building Silver Bulletin models , I’ve concluded that geography is underrated. Proximity is a pretty robust variable. Other things being equal, what happens in a neighboring state or congressional district or metro area will probably tell you something . FLIPR employs geography to calculate the correlations in vote outcomes between states. A complicated system of continental coefficients is part of the backbone of PELE , our soccer model. According to the Census Bureau , the United States consists of four major regions: the Northeast, the South, the Midwest and the West. But sometimes more precision is warranted. Both San Francisco and Cody, Wyoming, are within the Census Bureau’s West region. Is one likely to be at all informative about the other? Probably not. Spoiler alert: the inspiration for this post is a project we’re working on involving airports and the American aviation system. (We hope to have some fun results to show you early next year. 1 ) Geography matters a lot for air travel, from weather to seasonal passenger patterns. In doing the modeling for this project, it’s been helpful to categorize minor, regional airports 2 into geographic clusters. In building these regional clusters and trying to visualize them, I needed a grid more precise than the Census Bureau regions — but the system we had for FLIPR was a little too driven by politics rather than culture or geography. So how did I end up with 18 regions ? Mostly through trial and error. I’m a big respecter of local geographic customs, from “Minnesota Nice” to New Orleans YOLO. I wanted contiguous regions that felt like natural, coherent units people in each region would be happy enough to describe themselves as belonging to. That said, this exercise was harder than I expected. Certain regions within the U.S. are sometimes regarded as “flyover country.” As a Midwesterner, I wanted to pay particular attention to the parts of the country often neglected by cultural elites — like me nowadays, I suppose — rather than treating them as some undifferentiated mass. Northern Michigan (especially the Upper Peninsula) is pretty different than Ann Arbor or Detroit, for instance. There’s no one factor that drives these classifications. Other things being equal , state boundaries are helpful, and a couple of my proposed regions are coterminous with states. […]",
-      "source": "Nate Silver"
-    }
-  ],
+  "ai": [],
+  "tools": [],
   "market": [],
   "gmail_pending": [
     {
