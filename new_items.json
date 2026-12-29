@@ -1,7 +1,64 @@
 {
-  "ai": [],
-  "tools": [],
-  "market": [],
+  "ai": [
+    {
+      "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published": "Sun, 27 Dec 2026 14:50:31 +0000",
+      "summary_raw": "",
+      "content_text": "",
+      "source": "Google DeepMind Blog"
+    }
+  ],
+  "tools": [
+    {
+      "id": "https://www.natesilver.net/p/its-going-to-be-a-long-two-years",
+      "title": "It’s going to be a long two years",
+      "link": "https://www.natesilver.net/p/its-going-to-be-a-long-two-years",
+      "published": "Mon, 28 Dec 2026 20:39:24 GMT",
+      "summary_raw": "Cuba shows Trump getting more reckless as he gets older and weaker. It's up to Congress to do something about it.",
+      "content_text": "President Donald Trump, with Marco Rubio, Pete Hegseth and Chairman of the Joint Chiefs of Staff Air Force Gen. Dan Caine, briefs the press from Mar-a-Lago. Tasos Katopodis/Getty Images As you probably know by now, overnight the United States launched a series of air strikes against Cuba . While Trump vowed “ we’re not finished ,” it’s not clear whether this will become a prolonged attempt at regime change or more of a one-off surgical mission. Silver Bulletin doesn’t really offer foreign policy takes, so I’m going to look at this through a domestic politics lens. I also just got off a 12-hour flight 1 for what’s supposed to be the closest thing to an actual, extended vacation I’ll get until the 2028 presidential election. Of course, there are never really any predictably slow periods in American politics anymore. I could swear crazy news is more likely to happen the further away I am from home — the war with Iran began the last time I traveled abroad — but that might just be because there’s so much crazy news that the base rate is high. I will admit that, when we were informed early in the flight that the wifi wasn’t working, I had a premonition that we’d land to news of some sort of Cuba strike. That’s because preparations haven’t been particularly well concealed . Many Democrats and some Republicans, including Kansas’s Jerry Moran, Kentucky’s Rand Paul and Louisiana’s Bill Cassidy, had warned Trump against a Cuba strike without congressional authorization or without some demonstration that the U.S. was under imminent threat. Cassidy is leaving office after losing his primary in May, however, and Paul has maintained a relatively principled commitment to limited government. Moran is the interesting case in that he’ll be up for re-election in 2028, and suddenly Kansas looks more vulnerable for Republicans than he might ever have imagined. Subscribe now The Cuban government isn’t sympathetic to most Americans, but neither were the Iranian or Venezuelan ones. Polling conducted before the strike suggested a plurality of Americans opposed — but voters don’t necessarily have strong opinions about a hypothetical military mission. What’s clearer is that the public is war-weary, and the notion of a “ rally-around-the-flag” effect is outmoded. Even the killing of Osama bin Laden produced only a modest bump in Barack Obama’s approval ratings, and military actions since then have produced little gain for presidents in the short run and increasing amounts of trouble the longer the conflict persists, Iran being an instructive example : Maybe Trump thinks this can distract from his other problems, but that’s not how lame-duck terms usually work. Instead, problems pile on top of one another , and there isn’t necessarily any floor for how unpopular a president can become. Trump’s approval ratings remain radioactively poor , and there hasn’t been any persistent rebound despite a fairly meaningful decline in gas prices. […]",
+      "source": "Nate Silver"
+    }
+  ],
+  "market": [
+    {
+      "id": "https://www.poynter.org/?p=1213560",
+      "title": "Q&A: A fatal fire, a wrongful conviction and the journalism that helped undo it",
+      "link": "https://www.poynter.org/ethics-trust/2026/dick-lehr-wrongful-conviction-investigative-journalism/",
+      "published": "Tue, 29 Dec 2026 12:00:56 +0000",
+      "summary_raw": "On March 4, 1982, a fire ripped through a tenement building in Lowell, Massachusetts. It killed three adults and five children, becoming the deadliest fire in the city’s history. Investigators […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1214034",
+      "title": "AI promises to make writing easier. What might journalists lose?",
+      "link": "https://www.poynter.org/tech-tools/2026/what-journalists-lose-when-they-use-ai-to-write/",
+      "published": "Tue, 29 Dec 2026 11:30:42 +0000",
+      "summary_raw": "A mathematics professor at MIT recently used AI for the first time to solve a problem. He didn’t feel great about it. “I get the most joy when I’m confused,” […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1213782",
+      "title": "It’s been another brutal year for journalism. Here’s where media leaders see hope",
+      "link": "https://www.poynter.org/business-work/2026/reasons-for-optimism-in-journalism-2027/",
+      "published": "Mon, 28 Dec 2026 12:00:04 +0000",
+      "summary_raw": "It’s been a tough year in journalism. Outlets are closing, the government is arresting and subpoenaing journalists and artificial intelligence is upending web traffic. The seemingly persistent “economic headwinds” appear […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    },
+    {
+      "id": "https://www.poynter.org/?p=1214068",
+      "title": "The good, the bad and the baffling uses of AI in journalism in 2026",
+      "link": "https://www.poynter.org/tech-tools/2026/best-worst-ai-uses-journalism-2026/",
+      "published": "Mon, 28 Dec 2026 11:30:09 +0000",
+      "summary_raw": "AI made its way into virtually every corner of journalism in 2026, sometimes with encouraging results and sometimes with consequences that left us scratching our heads. As the year winds […]",
+      "content_text": "",
+      "source": "Poynter Institute"
+    }
+  ],
   "gmail_pending": [
     {
       "name": "FT Strategies (newsletter)",
