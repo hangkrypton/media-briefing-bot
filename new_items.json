@@ -1,17 +1,36 @@
 {
-  "ai": [
+  "ai": [],
+  "tools": [
     {
-      "id": "https://huggingface.co/blog/agentic-resource-discovery",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "published": "Wed, 30 Dec 2026 00:00:00 GMT",
-      "summary_raw": "",
+      "id": "tag:github.com,2008:publish_release/25768903447",
+      "title": "palewire released 4.0.0 at palewire/django-calaccess-scraped-data",
+      "link": "https://github.com/palewire/django-calaccess-scraped-data/releases/tag/4.0.0",
+      "published": "2027-01-02 04:54:25 -0800",
+      "summary_raw": "palewire released 4.0.0 of palewire/django-calaccess-scraped-data · January 2, 2027 04:54 palewire / /palewire/django-calaccess-scraped-data 4.0.0 Breaking Requires Python 3.11 or newer (3.11 to 3.14 are tested) and Django 5.2, 6.0 or 6.1 (Django 6 needs Python 3.12+). The live browser download and the Selenium dependency are gone. The state… Read more",
       "content_text": "",
-      "source": "Hugging Face Blog"
+      "source": "GitHub - palewire"
+    },
+    {
+      "id": "tag:github.com,2008:publish_release/25768872548",
+      "title": "palewire released 6.0.0 at palewire/django-calaccess-raw-data",
+      "link": "https://github.com/palewire/django-calaccess-raw-data/releases/tag/6.0.0",
+      "published": "2027-01-02 04:53:58 -0800",
+      "summary_raw": "palewire released 6.0.0 of palewire/django-calaccess-raw-data · January 2, 2027 04:53 palewire / /palewire/django-calaccess-raw-data 6.0.0 Added Support Django 5.2, 6.0 and 6.1, and django-postgres-copy 3 with psycopg 3 ( #1550 ). Changed Require Python 3.11 or newer; Python 3.11 to 3.14 are tested ( #1548 , #1550 ). Read source files a… Read more",
+      "content_text": "",
+      "source": "GitHub - palewire"
     }
   ],
-  "tools": [],
-  "market": [],
+  "market": [
+    {
+      "id": "https://www.ire.org/?p=211511",
+      "title": "IRE Voices: AJ Lagoe on sticking to the story and the impact of mentorship",
+      "link": "https://www.ire.org/2026/12/31/ire-voices-aj-lagoe/",
+      "published": "Thu, 31 Dec 2026 16:30:00 +0000",
+      "summary_raw": "IRE Voices: AJ Lagoe on sticking to the story and the impact of mentorship By Eily McIlvain \"I think one of the coolest parts about being a local journalist is that we don't go away,\" says AJ Lagoe, award-winning investigative journalist and longtime member of IRE. In 2014, after almost ten years of reporting, Lagoe…",
+      "content_text": "IRE Voices: AJ Lagoe on sticking to the story and the impact of mentorship By Eily McIlvain \"I think one of the coolest parts about being a local journalist is that we don't go away,\" says AJ Lagoe, award-winning investigative journalist and longtime member of IRE. In 2014, after almost ten years of reporting, Lagoe joined Minnesota's KARE 11, where he helped to launch their investigative team. With that team, Lagoe went on to receive some of journalism's highest honors. He won the Peabody Award in 2023 for his reporting on Minnesota's failure to effectively protect the public—and treat mentally ill offenders. Recovery Inc., his deep-dive investigation into recovery homes in Minnesota, won the Silver Award in the Regional/Local category of the 2025 Barlett & Steele Awards; Housing Hustle, a related series investigating widespread fraud in Medicaid-funded housing stabilization services, continues to pull the string he grasped onto with Recovery, Inc. His investigations have prompted Department of Justice asset freezes, grand jury subpoenas, and numerous wire and healthcare fraud indictments, as well as fraudulent program closures. \"...We keep finding more and more ways that programs meant to help really vulnerable people have been totally exploited for private gain,\" he says in an interview with IRE. Lagoe didn't always plan to be an investigative journalist. He got his degree in broadcast journalism from Syracuse University and began working as a general assignment reporter, until his boss asked if he would like to take on investigations. Lagoe said he would, though he didn't know how to do investigative work. \"So I literally Googled 'how to be an investigative reporter',\" he says. His search led him to IRE's annual conference. \"I went for the first time and fell in love with this sort of journalism. That kind of reinvigorated my career…I felt like I wasted a decade not attending IRE because I was winging it and trying to figure it out,\" he says. The mentorship of experienced journalists he met through IRE has buoyed Lagoe throughout his career, and it was not too long before he began mentoring younger journalists himself. Now, he says, \"At any one time, I have about 10 people that are in regular contact, younger journalists that are asking for help. \"And then, as often happens, sometimes the roles reverse,\" he says. He now consults those younger journalists for their opinions on his own work—and his mentors consult him as well. In almost two decades of involvement with IRE, Lagoe says, \"I've lost track of how many mentors I've had and how many mentees I've had.\" Lagoe says he found his tribe at IRE: other dedicated reporters from various backgrounds, with a variety of experiences and specialties. […]",
+      "source": "IRE (Investigative Reporters & Editors)"
+    }
+  ],
   "gmail_pending": [
     {
       "name": "FT Strategies (newsletter)",
